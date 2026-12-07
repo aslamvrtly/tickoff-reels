@@ -18,7 +18,11 @@ def align(wav_path, lines, voice_len):
         print("align: faster-whisper not available:", e); return None
     try:
         model = WhisperModel("base.en", device="cpu", compute_type="int8")
-        segs, _ = model.transcribe(str(wav_path), language="en", word_timestamps=True, vad_filter=False, beam_size=5)
+        import subprocess, numpy as np            # decode with ffmpeg (avoids PyAV version clashes)
+        pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(wav_path), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                             capture_output=True, check=True).stdout
+        audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
+        segs, _ = model.transcribe(audio, language="en", word_timestamps=True, vad_filter=False, beam_size=5)
         hyp = [(norm(w.word), w.start, w.end) for s in segs for w in (s.words or []) if norm(w.word)]
     except Exception as e:
         print("align: transcription failed:", e); return None
