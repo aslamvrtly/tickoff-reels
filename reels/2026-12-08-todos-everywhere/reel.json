@@ -1,0 +1,187 @@
+{
+ "title": "Your to-dos are everywhere. Here's the fix 👇 #shorts",
+ "format": "mini-story",
+ "funnel": "awareness",
+ "hook_type": "relatable question",
+ "publish_at": "2026-12-08T19:00:00+05:30",
+ "why_this_reel": "First reel on the page: the most universal pain on tickoff.chat ('Your to-dos are everywhere' – sticky notes, screenshots, voice notes, receipts) told as a 35-second story with a recurring character, Riya the freelancer. It shows the full loop once (message → board → reminder → done) so new followers instantly get what TickOff is, and ends on the free-trial CTA.",
+ "explain_en": "Scene 1 (desk, night): Riya, a freelancer in a purple top, thinks while sticky notes, a receipt and a phone screenshot pop up around her. Hook: 'Where do your to-dos live?' Scene 2: a note card shakes and gets a big red X, Riya looks shocked – she forgot the client proposal hidden in a screenshot. Scene 3 (cream brand background): Riya presents a phone with the TickOff WhatsApp chat; she types 'Add to Acme: send the proposal on Friday' and TickOff replies '✅ Task added'. Scene 4: the TickOff web board; the new card 'Send the proposal · Fri · Acme' pops into Pending. Scene 5: a phone lock screen at 8:00 with the morning summary and a reminder notification. Scene 6: the card flies from Pending to Done. Scene 7: CTA card – TickOff logo, 'Start free', 14 days free, no card, tickoff.chat – with Riya cheering, then the branded end card.",
+ "voice_style": "friendly, warm Indian-English storyteller, a little playful on the problem, confident and relieved on the solution",
+ "scenes": [
+  {
+   "bg": "desk",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Where do your **to-dos** live?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(200 700) rotate(-12)\"><rect x=\"-70\" y=\"-70\" width=\"140\" height=\"140\" rx=\"8\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-40 -25h80M-40 5h60M-40 35h70\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".5\"/></g></g><g class=\"pop\"><g transform=\"translate(860 640) rotate(10)\"><rect x=\"-70\" y=\"-70\" width=\"140\" height=\"140\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-40 -25h80M-40 5h60M-40 35h70\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".5\"/></g></g><g class=\"pop\"><g transform=\"translate(830 1000) rotate(-8)\"><rect x=\"-80\" y=\"-140\" width=\"160\" height=\"280\" rx=\"24\" fill=\"#1d2230\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-62\" y=\"-110\" width=\"124\" height=\"210\" rx=\"10\" fill=\"#9fd3f2\"/><path d=\"M-40 -70h80M-40 -40h50\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(220 1030) rotate(9)\"><path d=\"M-70 -110h140v220l-23-14-23 14-24-14-23 14-24-14-23 14z\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-40 -60h80M-40 -25h55M-40 10h70\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".5\"/></g></g><g data-char=\"woman\" data-x=\"540\" data-y=\"1760\" data-s=\"1\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "voiceover": "Sticky notes. Screenshots. Voice notes to yourself. So, where do your to-dos actually live?"
+  },
+  {
+   "bg": "desk",
+   "time": "day",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"shake\"><g transform=\"translate(760 900)\"><rect x=\"-150\" y=\"-110\" width=\"300\" height=\"220\" rx=\"16\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-110 -50h220M-110 0h160M-110 50h190\" stroke=\"#e6e0d2\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><path d=\"M640 790l240 220M880 790l-240 220\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M640 790l240 220M880 790l-240 220\" stroke=\"#ff6b6b\" stroke-width=\"18\" stroke-linecap=\"round\"/></g><g class=\"float\"><g transform=\"translate(560 640)\"><circle r=\"46\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -22v28M0 22v2\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g data-char=\"woman\" data-x=\"300\" data-y=\"1760\" data-s=\"1\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "voiceover": "Riya forgot a client proposal. Again. It was in a screenshot… somewhere."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"woman\" data-x=\"230\" data-y=\"1800\" data-s=\"0.85\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "phone": {
+    "pos": "right",
+    "chat": [
+     {
+      "from": "me",
+      "text": "Add to Acme: send the proposal on Friday",
+      "time": "9:41"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Acme · Due Friday",
+      "time": "9:41"
+     }
+    ]
+   },
+   "voiceover": "Now she just texts TickOff on WhatsApp. Add to Acme, send the proposal on Friday."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "board": {
+    "project": "Acme",
+    "pending": [
+     {
+      "t": "Review the contract",
+      "due": "Today",
+      "p": "Acme"
+     }
+    ],
+    "working": [
+     {
+      "t": "Design the homepage",
+      "due": "Thu",
+      "p": "Acme"
+     }
+    ],
+    "done": [
+     {
+      "t": "Kick-off call",
+      "p": "Acme"
+     }
+    ],
+    "add": {
+     "col": "pending",
+     "t": "Send the proposal",
+     "due": "Fri",
+     "p": "Acme"
+    }
+   },
+   "voiceover": "It lands on a clean board, in the right project, with the date."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "phone": {
+    "pos": "center",
+    "screen": "lock",
+    "clock": "8:00",
+    "date": "Friday",
+    "notifs": [
+     {
+      "title": "TickOff",
+      "time": "8:00",
+      "text": "Good morning, Riya! ☀️ 2 tasks due today"
+     },
+     {
+      "title": "TickOff",
+      "time": "9:00",
+      "text": "⏰ Reminder: “Send the proposal” is due today"
+     }
+    ]
+   },
+   "voiceover": "Friday morning? A reminder, right on time."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "board": {
+    "project": "Acme",
+    "pending": [
+     {
+      "t": "Send the proposal",
+      "due": "Fri",
+      "p": "Acme"
+     },
+     {
+      "t": "Review the contract",
+      "due": "Today",
+      "p": "Acme"
+     }
+    ],
+    "working": [
+     {
+      "t": "Design the homepage",
+      "due": "Thu",
+      "p": "Acme"
+     }
+    ],
+    "done": [
+     {
+      "t": "Kick-off call",
+      "p": "Acme"
+     }
+    ],
+    "move": {
+     "t": "Send the proposal",
+     "to": "done"
+    }
+   },
+   "voiceover": "Proposal sent. Ticked off. Nothing new to learn."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"woman\" data-x=\"540\" data-y=\"1800\" data-s=\"0.7\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "cta": {
+    "line": "Your to-dos, one **WhatsApp** message away."
+   },
+   "voiceover": "Try TickOff free for fourteen days. No card needed. Link in bio."
+  }
+ ],
+ "thumbnail": {
+  "text": "Your to-dos are **everywhere**"
+ },
+ "caption": "Sticky notes, screenshots, voice notes to yourself… 😅\nTickOff turns one WhatsApp message into a task, puts it on a clean board and reminds you on time.\n\nWhere do YOUR to-dos live? 👇\nStart free for 14 days (no card) → link in bio / tickoff.chat",
+ "first_comment": "What would you send TickOff first? 👇",
+ "hashtags": [
+  "#tickoff",
+  "#productivity",
+  "#todolist",
+  "#whatsapp",
+  "#freelancer",
+  "#taskmanagement",
+  "#worksmarter"
+ ],
+ "claims_check": [
+  {
+   "claim": "Messages like 'Add to Acme: send the proposal on Friday' become a task under that project with the due date",
+   "source": "https://tickoff.chat (hero + How it works)"
+  },
+  {
+   "claim": "Board has Pending / Working / Done columns and projects",
+   "source": "https://tickoff.chat (Projects section)"
+  },
+  {
+   "claim": "Morning task list and reminders before due dates",
+   "source": "https://tickoff.chat (Get reminded)"
+  },
+  {
+   "claim": "14 days free, no card needed",
+   "source": "https://tickoff.chat (Price section, checked 2026-12-07)"
+  }
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Only features listed on tickoff.chat; Riya and Acme are fictional (Acme is the site's own demo name); no user counts, ratings or testimonials; WhatsApp named only as the channel the product works on, no WhatsApp logo or claim of affiliation; free-trial terms match the site; no price shown."
+ }
+}

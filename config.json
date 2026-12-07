@@ -1,0 +1,20 @@
+{
+  "brand": {
+    "name": "TickOff",
+    "handle": "tickoff.chat",
+    "end_line": "Task management, as easy as a **WhatsApp** message."
+  },
+  "voice": {
+    "model": "gemini-2.5-flash-preview-tts",
+    "name": "Puck",
+    "style": "friendly, upbeat Indian-English narrator talking to one person, like a helpful friend showing a cool trick; natural human pace, light smile in the voice, not salesy, not robotic"
+  },
+  "post_time": "19:00",
+  "timezone_offset": "+05:30",
+  "every_days": 2,
+  "accounts": [
+    "instagram:@TODO-tickoff-handle",
+    "youtube:TODO-tickoff-channel"
+  ],
+  "template": "promo"
+}

@@ -1,0 +1,70 @@
+name: Build and post reels
+
+on:
+  push:
+    branches: [main]
+    paths: ["reels/**/reel.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reels
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check secrets
+        id: check
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "GEMINI_API_KEY secret is not set yet; skipping."; echo "ok=false" >> "$GITHUB_OUTPUT"
+          else echo "ok=true" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.ok == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        if: steps.check.outputs.ok == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          pip install -q -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Voice, render, post
+        if: steps.check.outputs.ok == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
+          YKW_API_TOKEN: ${{ secrets.YKW_API_TOKEN }}
+        run: python scripts/process_reels.py
+
+      - name: Keep the videos as a download (7 days)
+        if: always() && steps.check.outputs.ok == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tickoff-reels-${{ github.run_number }}
+          path: |
+            reels/**/reel.mp4
+            reels/**/thumbnail.png
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Save status
+        if: always() && steps.check.outputs.ok == 'true'
+        run: |
+          git config user.name "reels-bot"
+          git config user.email "reels-bot@users.noreply.github.com"
+          git add reels/*/status.json || true
+          git diff --cached --quiet || (git commit -m "Reel status [skip ci]" && git pull --rebase && git push)

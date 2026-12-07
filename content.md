@@ -1,0 +1,54 @@
+# TickOff content plan
+
+Rotate formats (never the same one twice in a row). Each reel = one idea, one "aha", one CTA.
+
+## Formats
+| format | funnel | what it is |
+| --- | --- | --- |
+| `mini-story` | awareness | A short relatable story with a recurring character: problem → texts TickOff → saved. |
+| `pov` | awareness | "POV: you just remembered you promised the client…" Funny, first-person, fast cuts, TickOff fixes it. |
+| `before-after` | awareness | Chaos (sticky notes, screenshots, voice notes, receipts, "chat with yourself") vs one clean board. |
+| `tip` | awareness | A genuine productivity tip (2-minute rule, brain dump, plan tomorrow tonight, one project per client…) shown done with TickOff. Fact-check any non-product claim (2 sources) and log it in `claims_check`. |
+| `myth-buster` | awareness | "You don't need another app", "Task managers are only for teams", "To-do lists don't work" → the honest take. |
+| `challenge` | awareness | Uses the GUESS! quiz: "How many words to add a task?", "Which is faster?" → reveal with the chat. |
+| `demo` | consideration | "Watch one message become a task" — screen-led, chat → board → reminder in 30 s. |
+| `voice-note` | consideration | Driving / cooking / walking → send a voice note → it's a task. |
+| `feature` | consideration | One feature spotlight: morning list, "What's overdue?", projects, move a date, undo, quiet hours, widgets, web + apps sync. |
+| `persona` | consideration | "If you're a freelancer / shop owner / student / parent / doctor's receptionist / teacher…" a day with TickOff. |
+| `objection` | consideration | Answer a doubt from the site: "Does it read my chats?" (only messages sent to its number), "I'll delete by mistake" (asks first, undo), "Another app to learn?" (nothing to learn). |
+| `offer` | conversion | The trial: 14 days free, no card, cancel any time, (India) less than ₹9 a day. Direct CTA. |
+| `series` | any | Multi-part mini-series with the recurring cast ("Riya's crazy week, part 2"). Ends with a soft CTA or "follow for part 3". |
+
+## Idea bank (take, adapt, or invent better; tie to the week's trend when possible)
+- Your to-dos are everywhere (sticky note, screenshot, voice note, email to yourself, back of a receipt).
+- POV: the client asks "Did you send it?" and you haven't even started.
+- POV: you send "remind me to pay rent on Sunday" and actually get reminded.
+- "Chat with yourself" on WhatsApp is not a to-do list (messages get buried).
+- The 3 messages that run my whole week: "What's due today?", "What's overdue?", "done 2".
+- Shop owner Anwar: customer orders on WhatsApp → "Add to Shop: deliver 5 boxes to Raju Stores tomorrow".
+- Student Meera in exam week: one project per subject, morning list of what to revise.
+- Mom's grocery + school fee + doctor appointment… all in one chat (Personal / Home projects).
+- Driving? Send a voice note, it becomes a task.
+- Morning routine: 8 AM list arrives → you know your day before chai.
+- Quiet hours: no task pings after 10 PM (22:00–07:00).
+- "Undo" — sent the wrong thing? Just type undo.
+- Move a deadline by text: "Move the website update to Friday".
+- One project per client: start the message with the project name.
+- Laptop and phone, same board: web + iPhone + Android widgets.
+- Guess: how long to add a task in TickOff? (one message).
+- Why most to-do apps fail: you have to remember to open them. You already open WhatsApp.
+- Plan tomorrow tonight: send 3 tasks before bed, wake up to the list.
+- Brain dump: empty your head into TickOff in 60 seconds.
+- Month-end invoice chaos for freelancers.
+- Diwali / wedding season / Onam prep checklist via chat.
+- New Year resolution → tasks with dates (late Dec).
+- Team of one: a freelancer's whole business in one chat.
+- "Does it read my chats?" — no, only what you send to its number.
+- Trial explainer: day 1 sign up, day 7 check-in, day 12 reminder, day 14 decide — nothing charged unless you choose.
+- Less than ₹9 a day (India) vs the cost of one forgotten deadline.
+- Unlimited projects and tasks; nothing to set up.
+- Sticky-note wall vs one board (before/after).
+- Human support: real people help if you get stuck.
+
+## Used
+- 2026-12-08 · mini-story · awareness · "Your to-dos are everywhere" (Riya, proposal → board → reminder → done)
