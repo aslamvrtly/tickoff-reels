@@ -362,7 +362,8 @@ function subtitles(t){
   let i=T.findIndex(x=>t>=x.start&&t<x.end); if(i<0){$('#sub').innerHTML='';subKey='';return;}
   const {start,end}=T[i], chunks=CH[i]; if(!chunks.length){$('#sub').innerHTML='';return;}
   const total=chunks.reduce((a,c)=>a+c.length,0), span=Math.max(.5,(end-start)-.3);
-  let acc=0, ci=0, wi=0; const p=clamp((t-start-.1)/span)*total;
+  let acc=0, ci=0, wi=0; let p=clamp((t-start-.1)/span)*total;
+  const WT=R.words&&R.words[i]; if(WT&&WT.length===total){ let k=0; while(k+1<total&&WT[k+1][0]<=t+0.05) k++; p=k+0.5; }
   for(ci=0;ci<chunks.length;ci++){ if(p<acc+chunks[ci].length||ci===chunks.length-1){wi=Math.floor(p-acc);break;} acc+=chunks[ci].length; }
   wi=clamp(wi,0,chunks[ci].length-1); const key=i+':'+ci+':'+wi; if(key!==subKey){subKey=key;$('#sub').innerHTML='<p>'+chunks[ci].map((w,k)=>k===wi?'<i>'+esc(w)+'</i>':esc(w)).join(' ')+'</p>';}
 }

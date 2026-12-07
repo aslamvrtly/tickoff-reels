@@ -94,9 +94,19 @@ def main():
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE); w.writeframes(pcm)
     voice_len = len(pcm) / 2 / RATE
 
-    # Scene boundaries: the N-1 longest pauses inside the voice, else split by text length.
-    n = len(lines); cuts = None
-    if not dry and n > 1:
+    # Scene boundaries: word-level alignment (faster-whisper), else the N-1 longest pauses, else text length.
+    n = len(lines); cuts = None; words = None
+    if not dry:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from align import align
+        words = align(raw_path, lines, voice_len)
+        if words and all(words):
+            cuts = [(words[i - 1][-1][1] + words[i][0][0]) / 2 for i in range(1, n)]
+            if any(b <= a for a, b in zip([0.0] + cuts, cuts + [voice_len])):
+                print("align: scene order broken, falling back"); cuts = None; words = None
+        else:
+            words = None
+    if cuts is None and not dry and n > 1:
         sil = [(a, b) for a, b in silence_boundaries(raw_path) if 0.3 < a < voice_len - 0.3]
         if len(sil) >= n - 1:
             longest = sorted(sorted(sil, key=lambda x: x[1] - x[0], reverse=True)[:n - 1])
@@ -118,8 +128,11 @@ def main():
     full = pad(LEAD) + pcm + pad(TAIL + END_CARD)
     amp = envelope(full) if not dry else fake_envelope(total, timings)
     (reel_dir / "timings.json").write_text(json.dumps(
-        {"total": total, "end_card": END_CARD, "scenes": timings, "amp_fps": AMP_FPS, "amp": amp}))
-    print(f"voice {voice_len:.1f}s, total {total:.1f}s, {n} scenes")
+        {"total": total, "end_card": END_CARD, "scenes": timings, "amp_fps": AMP_FPS, "amp": amp,
+         "words": [[[round(LEAD + a, 3), round(LEAD + b, 3)] for a, b in sc] for sc in words] if words else None}))
+    print(f"voice {voice_len:.1f}s, total {total:.1f}s, {n} scenes, word sync: {'yes' if words else 'no'}")
+    for i, tm in enumerate(timings):
+        print(f"  scene {i}: {tm['start']:6.2f}-{tm['end']:6.2f}  {lines[i][:60]}")
 
 
 if __name__ == "__main__":

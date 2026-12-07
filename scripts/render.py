@@ -49,7 +49,7 @@ def main():
     reel = json.loads((reel_dir / "reel.json").read_text(encoding="utf-8"))
     tim = json.loads((reel_dir / "timings.json").read_text())
     data = {"reel": reel, "timings": tim["scenes"], "total": tim["total"], "brand": cfg["brand"],
-            "amp": tim.get("amp", []), "amp_fps": tim.get("amp_fps", 30), "end_card": tim.get("end_card", 0)}
+            "amp": tim.get("amp", []), "words": tim.get("words"), "amp_fps": tim.get("amp_fps", 30), "end_card": tim.get("end_card", 0)}
     total = tim["total"]; frames = int(total * FPS)
 
     with sync_playwright() as p:
