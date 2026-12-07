@@ -15,7 +15,7 @@ Repo → Settings → Secrets and variables → Actions:
 | `YKW_API_TOKEN` | secret | Token from studio.youknowwhy.co (API page) |
 | `GEMINI_TTS_MODEL` | variable (optional) | Override the TTS model in `config.json` |
 
-Set the TickOff Instagram + YouTube account ids from the studio in `config.json` → `accounts` (while they contain `TODO`, reels are rendered only; download them from the run's **Artifacts**).
+Accounts (`config.json` → `accounts`): `instagram:@tickoff.chat`, `youtube:TickOff` (both connected in the studio).
 Brand, voice, post time and cadence (`every_days`) live in `config.json`. Logo and colours come from tickoff.chat; font: Inter (OFL).
 
 ## Local test

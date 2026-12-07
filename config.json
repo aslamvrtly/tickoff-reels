@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "TickOff",
-    "handle": "tickoff.chat",
+    "handle": "@tickoff.chat",
     "end_line": "Task management, as easy as a **WhatsApp** message."
   },
   "voice": {
@@ -13,8 +13,8 @@
   "timezone_offset": "+05:30",
   "every_days": 2,
   "accounts": [
-    "instagram:@TODO-tickoff-handle",
-    "youtube:TODO-tickoff-channel"
+    "instagram:@tickoff.chat",
+    "youtube:TickOff"
   ],
   "template": "promo"
 }
