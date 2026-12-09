@@ -52,3 +52,4 @@ Rotate formats (never the same one twice in a row). Each reel = one idea, one "a
 
 ## Used
 - 2026-12-08 · mini-story · awareness · "Your to-dos are everywhere" (Riya, proposal → board → reminder → done)
+- 2026-12-10 · pov · awareness · "Wedding week + a client deadline" (Sam, voice note → Work/Wedding projects → Monday morning list)

@@ -1,0 +1,165 @@
+{
+ "title": "POV: wedding week AND a client deadline 😅 #shorts",
+ "format": "pov",
+ "funnel": "awareness",
+ "hook_type": "POV",
+ "publish_at": "2026-12-10T19:00:00+05:30",
+ "voice_style": "playful, slightly frazzled Indian-English friend on the chaos, then calm and relieved once TickOff takes over; natural pace",
+ "why_this_reel": "Mid-December is peak Indian wedding season, and almost everyone is juggling a family wedding with year-end work. A POV hook ('your cousin's wedding week + a client deadline') is instantly relatable and different from the first reel's mini-story format. It introduces Sam (the busy-professional recurring character), shows the voice-note feature in a natural moment (between dances), separate Work and Wedding projects on one board, and the morning list. Awareness reel with a soft trial CTA.",
+ "explain_en": "Scene 1 (city at night, wedding string lights blinking): Sam in a blue shirt shrugs while a gift box pops in and his phone shakes with red notes. Hook text: 'POV: wedding week + a deadline'. Scene 2 (room at night): two long lists slide in from both sides (aunty's and the boss's) and a scribbled thought cloud wobbles over Sam, who looks overwhelmed. Scene 3 (cream): Sam presents a phone with the TickOff WhatsApp chat: he sends a voice note, TickOff replies '✅ Task added · Work · Due Monday', then he types 'Add to Wedding: pick up the sherwani on Thursday' and gets '✅ Task added · Wedding · Due Thursday'. Scene 4: the TickOff board with Wedding and Work cards mixed; a new card 'Gift for the couple · Fri · Wedding' pops into Pending. Scene 5: phone lock screen, Monday 8:00, 'Good morning, Sam! ☀️ 2 tasks due today' plus a reminder for the client report. Scene 6: CTA card 'Enjoy the wedding. We'll hold the to-dos.' with Sam cheering below, then the branded end card.",
+ "scenes": [
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "POV: **wedding** week + a deadline",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 520Q540 620 1060 520\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><g class=\"blink\"><circle cx=\"80\" cy=\"523\" r=\"18\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"200\" cy=\"539\" r=\"18\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"320\" cy=\"551\" r=\"18\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"440\" cy=\"558\" r=\"18\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"560\" cy=\"559\" r=\"18\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"680\" cy=\"556\" r=\"18\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"800\" cy=\"548\" r=\"18\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"920\" cy=\"534\" r=\"18\" fill=\"#16a34a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g class=\"pop\"><g transform=\"translate(220 1080)\"><rect x=\"-110\" y=\"-80\" width=\"220\" height=\"170\" rx=\"10\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-125\" y=\"-120\" width=\"250\" height=\"55\" rx=\"10\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 -120v210\" stroke=\"#ffe066\" stroke-width=\"26\"/><path d=\"M0 -120c-60-70-110-20-60 0c50 20 60 0 60 0c0 0 10 20 60 0c50-20 0-70-60 0\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g class=\"shake\"><g transform=\"translate(860 900) rotate(12)\"><rect x=\"-70\" y=\"-125\" width=\"140\" height=\"250\" rx=\"22\" fill=\"#1d2230\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-54\" y=\"-98\" width=\"108\" height=\"185\" rx=\"8\" fill=\"#9fd3f2\"/><path d=\"M-30 -55h60M-30 -20h40M-30 15h55\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/></g></g><g data-char=\"man\" data-x=\"540\" data-y=\"1760\" data-s=\"1\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "voiceover": "POV: it's your cousin's wedding week. Mehendi on Thursday, sangeet on Friday… and the client wants the report by Monday."
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-r\"><g transform=\"translate(190 860) rotate(-10)\"><rect x=\"-95\" y=\"-140\" width=\"190\" height=\"280\" rx=\"8\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-60 -90h120M-60 -45h90M-60 0h110M-60 45h80M-60 90h100\" stroke=\"#0b1d3a\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\".45\"/></g></g><g class=\"slide-l\"><g transform=\"translate(890 860) rotate(9)\"><rect x=\"-95\" y=\"-140\" width=\"190\" height=\"280\" rx=\"8\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-60 -90h120M-60 -45h90M-60 0h110M-60 45h80M-60 90h100\" stroke=\"#0b1d3a\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\".45\"/></g></g><g class=\"wobble\"><g transform=\"translate(540 1060)\"><path d=\"M-150 40c-60 0-60-80 0-80c0-60 90-70 110-20c30-50 130-40 130 20c60 0 60 80 0 80z\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-90 0c30-30 50 30 80 0s50 30 80 0s50 30 60 0\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"9\" stroke-linecap=\"round\"/></g></g><g data-char=\"man\" data-x=\"540\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "voiceover": "Aunty sends a list. Your boss sends a list. Your brain? Completely full."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-x=\"230\" data-y=\"1800\" data-s=\"0.85\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "phone": {
+    "pos": "right",
+    "chat": [
+     {
+      "voice": true
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Work · Due Monday",
+      "time": "21:14"
+     },
+     {
+      "from": "me",
+      "text": "Add to Wedding: pick up the sherwani on Thursday",
+      "time": "21:15"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Wedding · Due Thursday",
+      "time": "21:15"
+     }
+    ]
+   },
+   "voiceover": "So between dances, Sam just sends TickOff a voice note on WhatsApp. Client report, Monday. Sherwani, Thursday. Done."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "board": {
+    "project": "Wedding",
+    "pending": [
+     {
+      "t": "Pick up the sherwani",
+      "due": "Thu",
+      "p": "Wedding"
+     },
+     {
+      "t": "Book cab for Aunty",
+      "due": "Fri",
+      "p": "Wedding"
+     }
+    ],
+    "working": [
+     {
+      "t": "Client report",
+      "due": "Mon",
+      "p": "Work"
+     }
+    ],
+    "done": [
+     {
+      "t": "Send RSVP",
+      "p": "Wedding"
+     }
+    ],
+    "add": {
+     "col": "pending",
+     "t": "Gift for the couple",
+     "due": "Fri",
+     "p": "Wedding"
+    }
+   },
+   "voiceover": "Wedding jobs and work jobs, each in its own project, on one clean board."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "phone": {
+    "pos": "center",
+    "screen": "lock",
+    "clock": "8:00",
+    "date": "Monday",
+    "notifs": [
+     {
+      "title": "TickOff",
+      "time": "8:00",
+      "text": "Good morning, Sam! ☀️ 2 tasks due today"
+     },
+     {
+      "title": "TickOff",
+      "time": "9:00",
+      "text": "⏰ Reminder! Your task “Client report” is due today."
+     }
+    ]
+   },
+   "voiceover": "And on Monday morning, your list arrives before your chai. No panic."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-x=\"540\" data-y=\"1800\" data-s=\"0.7\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "cta": {
+    "line": "Enjoy the wedding. We'll hold the **to-dos**.",
+    "button": "Start free",
+    "points": "14 days free · No card needed"
+   },
+   "voiceover": "Dance freely. Let TickOff remember the rest. Try it free for fourteen days, no card needed."
+  }
+ ],
+ "thumbnail": {
+  "text": "Wedding week vs **deadline**"
+ },
+ "caption": "Wedding week + a client deadline = full brain 😅\nSend TickOff a WhatsApp message or a voice note and it becomes a task with a date, in the right project, with a reminder.\n\nHow many weddings are on YOUR calendar this month? 💍\nStart free for 14 days (no card) → link in bio / tickoff.chat",
+ "first_comment": "What's the one wedding task you always forget? 👇",
+ "hashtags": [
+  "#tickoff",
+  "#productivity",
+  "#weddingseason",
+  "#todolist",
+  "#whatsapp",
+  "#reminders",
+  "#worksmarter"
+ ],
+ "claims_check": [
+  {
+   "claim": "A WhatsApp text or voice note to TickOff becomes a task under a project with its due date",
+   "source": "https://tickoff.chat (hero + How it works), as recorded in repo CLAUDE.md; live re-check on 2026-12-09 FAILED (fetch permission not answered) – last verified 2026-12-07"
+  },
+  {
+   "claim": "One board with Pending / Working / Done and projects",
+   "source": "https://tickoff.chat (Projects), last verified 2026-12-07; re-check 2026-12-09 failed"
+  },
+  {
+   "claim": "Morning task list and reminders before due dates",
+   "source": "https://tickoff.chat (Get reminded), last verified 2026-12-07; re-check 2026-12-09 failed"
+  },
+  {
+   "claim": "14 days free, no card needed",
+   "source": "https://tickoff.chat (Price), last verified 2026-12-07; re-check 2026-12-09 failed"
+  }
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Only features already listed on tickoff.chat (no price shown). Sam is a fictional story character; Work/Wedding are generic project names; no user counts, ratings or testimonials. WhatsApp named only as the channel TickOff works on, no logo or affiliation. Wedding shown as a generic family celebration (lights, gift box), no religious symbols or rituals. No competitors, no urgency claims."
+ }
+}
