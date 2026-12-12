@@ -1,0 +1,153 @@
+{
+ "title": "Freelancers, what's due on Dec 15? 😬 Hands full? Just talk #shorts",
+ "format": "voice-note",
+ "funnel": "consideration",
+ "hook_type": "bold question tied to a real deadline",
+ "publish_at": "2026-12-13T19:00:00+05:30",
+ "voice_style": "warm, quick Indian-English storyteller; a little 'uh-oh' on the deadline, relieved and easy on the voice-note fix (Puck)",
+ "why_this_reel": "The third advance-tax instalment is due on 15 December, two days after this reel posts, and it's widely in the news this week (freelancers with non-salary income are a big part of the audience). The last two reels were awareness (mini-story, POV), so this is a consideration reel in a new format, voice-note, showing a feature we haven't shown yet: send a voice note while your hands are full and it becomes a task with a date, then a reminder and the board. Riya (freelancer) returns from reel one for continuity. Learnings has no data yet.",
+ "explain_en": "Scene 1 (city street, sunset): Riya in her purple top thinks, a question bubble floats left and a calendar pops in on the right with one date circled in red (pulsing). Hook title: 'Freelancers, what's due on Dec 15?' Scene 2 (city, sunset): Riya looks shocked, two grocery bags wobble at her sides and a phone buzzes above them: she remembers advance tax with no free hands. Scene 3 (cream): Riya presents a phone with the TickOff WhatsApp chat; a voice-note bubble appears and TickOff replies '✅ Task added · Personal · Due Tue 15 Dec'. Scene 4 (cream): lock screen Monday 9:00 with the reminder '⏰ Reminder! Your task “Pay advance tax” is due tomorrow.' Scene 5 (cream): the TickOff board, project Personal; the card 'Pay advance tax' flies from Pending to Done. Scene 6 (cream): CTA card 'Hands full? Just send a voice note.' with Start free / 14 days free · No card needed, Riya cheering below, then the branded end card.",
+ "scenes": [
+  {
+   "bg": "city",
+   "time": "sunset",
+   "camera": "zoom-in",
+   "title": "Freelancers, what's due on **Dec 15**?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(780 760) rotate(6)\"><rect x=\"-170\" y=\"-170\" width=\"340\" height=\"330\" rx=\"22\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-170 -170h340v80h-340z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-90 -195v50M90 -195v50\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><rect x=\"-135\" y=\"-60\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/><rect x=\"-63\" y=\"-60\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/><rect x=\"9\" y=\"-60\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/><rect x=\"81\" y=\"-60\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/><rect x=\"-135\" y=\"0\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/><rect x=\"-63\" y=\"0\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/><rect x=\"9\" y=\"0\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/><rect x=\"81\" y=\"0\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/><rect x=\"-135\" y=\"60\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/><rect x=\"-63\" y=\"60\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/><rect x=\"9\" y=\"60\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/><rect x=\"81\" y=\"60\" width=\"56\" height=\"44\" rx=\"6\" fill=\"#e9e4f7\"/></g></g><g class=\"pulse\"><g transform=\"translate(780 760) rotate(6)\"><circle cx=\"-35\" cy=\"22\" r=\"52\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"12\"/></g></g><g class=\"float\"><g transform=\"translate(250 640)\"><circle r=\"50\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-12 -18q12 -18 24 0q0 14 -12 20v10M0 26v2\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"9\" stroke-linecap=\"round\"/></g></g><g data-char=\"woman\" data-x=\"360\" data-y=\"1760\" data-s=\"1\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "voiceover": "Freelancers, quick one. What's due on the fifteenth of December?"
+  },
+  {
+   "bg": "city",
+   "time": "sunset",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"wobble\"><g><g transform=\"translate(330 1290)\"><path d=\"M-30 -80q30 -50 60 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"8\"/><rect x=\"-62\" y=\"-80\" width=\"124\" height=\"140\" rx=\"14\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-20\" cy=\"-95\" r=\"22\" fill=\"#16a34a\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g transform=\"translate(750 1290)\"><path d=\"M-30 -80q30 -50 60 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"8\"/><rect x=\"-62\" y=\"-80\" width=\"124\" height=\"140\" rx=\"14\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-20\" cy=\"-95\" r=\"22\" fill=\"#16a34a\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g></g><g class=\"pop\"><g transform=\"translate(780 640)\"><rect x=\"-80\" y=\"-130\" width=\"160\" height=\"260\" rx=\"26\" fill=\"#1d2230\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-62\" y=\"-104\" width=\"124\" height=\"196\" rx=\"10\" fill=\"#9fd3f2\"/></g></g><g class=\"shake\"><g transform=\"translate(780 640)\"><path d=\"M-130 -40q-25 40 0 80M130 -40q25 40 0 80\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/></g></g><g data-char=\"woman\" data-x=\"540\" data-y=\"1760\" data-s=\"1\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "voiceover": "Advance tax. And Riya remembers it now, in the middle of the street, with both hands full of groceries."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"woman\" data-x=\"255\" data-y=\"1800\" data-s=\"0.82\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "phone": {
+    "pos": "right",
+    "chat": [
+     {
+      "voice": true
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Personal · Due Tue 15 Dec",
+      "time": "6:42"
+     }
+    ]
+   },
+   "voiceover": "So she just sends TickOff a voice note on WhatsApp. Add to Personal, pay advance tax on the fifteenth. Done."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "phone": {
+    "pos": "center",
+    "screen": "lock",
+    "clock": "9:00",
+    "date": "Monday, 14 December",
+    "notifs": [
+     {
+      "title": "TickOff",
+      "time": "9:00",
+      "text": "⏰ Reminder! Your task “Pay advance tax” is due tomorrow."
+     }
+    ]
+   },
+   "voiceover": "The day before, a reminder. No scrolling through chats, no last-minute panic."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "board": {
+    "project": "Personal",
+    "pending": [
+     {
+      "t": "Pay advance tax",
+      "due": "Tue",
+      "p": "Personal"
+     },
+     {
+      "t": "Renew phone plan",
+      "due": "Fri",
+      "p": "Personal"
+     }
+    ],
+    "working": [
+     {
+      "t": "Send Acme invoice",
+      "due": "Mon",
+      "p": "Acme"
+     }
+    ],
+    "done": [
+     {
+      "t": "Book gas cylinder",
+      "p": "Home"
+     }
+    ],
+    "move": {
+     "t": "Pay advance tax",
+     "to": "done"
+    }
+   },
+   "voiceover": "Paid. Ticked off. Back to the work that actually pays."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"woman\" data-x=\"540\" data-y=\"1800\" data-s=\"0.7\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "cta": {
+    "line": "Hands full? Just send a **voice note**.",
+    "button": "Start free",
+    "points": "14 days free · No card needed"
+   },
+   "voiceover": "Hands full? Just talk. Try TickOff free for fourteen days."
+  }
+ ],
+ "thumbnail": {
+  "text": "What's due on **Dec 15**?"
+ },
+ "end_line": "Your to-dos, one voice note away.",
+ "caption": "Freelancers: December 15 is advance-tax day 😬\nHands full? Send TickOff a voice note on WhatsApp. It becomes a task with a date, and you get a reminder before it's due.\n\nWhat's the deadline you always remember too late? 👇\nStart free for 14 days (no card) → link in bio / tickoff.chat",
+ "first_comment": "What would YOUR first voice note to TickOff say? 🎙️",
+ "hashtags": [
+  "#tickoff",
+  "#freelancer",
+  "#productivity",
+  "#whatsapp",
+  "#reminders",
+  "#todolist",
+  "#worksmarter"
+ ],
+ "claims_check": [
+  {
+   "claim": "You can send TickOff a voice note on WhatsApp and it becomes a task",
+   "source": "CLAUDE.md product section (from https://tickoff.chat). Live re-check of tickoff.chat FAILED on 2026-12-12 (fetch permission not granted in the unattended run) – please verify before posting"
+  },
+  {
+   "claim": "Messages like 'Add to <Project>: <task> on <day>' become a task under that project with the date; board with Pending / Working / Done and projects",
+   "source": "https://tickoff.chat (checked 2026-12-07); live re-check failed 2026-12-12"
+  },
+  {
+   "claim": "Reminders before due dates",
+   "source": "https://tickoff.chat (Get reminded, checked 2026-12-07); live re-check failed 2026-12-12"
+  },
+  {
+   "claim": "14 days free, no card needed",
+   "source": "https://tickoff.chat (Price, checked 2026-12-07); live re-check failed 2026-12-12"
+  },
+  {
+   "claim": "(non-product) The third advance-tax instalment in India is due on 15 December 2026",
+   "source": "https://www.businesstoday.in/latest/trends/photo/fd-interest-rent-freelance-income-does-the-december-15-advance-tax-deadline-apply-to-you-571932-2026-12-08 ; https://studycafe.in/dec-15-advance-tax-due-date-approaches-for-third-instalment-check-who-must-pay-eligibility-and-penalties-428009.html (searched 2026-12-12)"
+  }
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Only features from the TickOff product description (voice notes, project tasks with dates, reminders, board); no price mentioned; Riya, Acme and all tasks are fictional; no user counts, ratings or testimonials; WhatsApp named only as the channel TickOff works on, no logo, no affiliation implied; no competitors; the tax mention is just a well-publicised date (no tax advice, amounts or financial-return claims); no misleading urgency (the date is a real public deadline, not an offer). Note: the live tickoff.chat re-check could not run this time."
+ }
+}
