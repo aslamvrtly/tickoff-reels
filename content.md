@@ -54,3 +54,4 @@ Rotate formats (never the same one twice in a row). Each reel = one idea, one "a
 - 2026-12-08 · mini-story · awareness · "Your to-dos are everywhere" (Riya, proposal → board → reminder → done)
 - 2026-12-11 · pov · awareness · "POV: You're in charge of the wedding" (Sam, wedding season: Wedding project → What's due today? → reminder → board)
 - 2026-12-13 · voice-note · consideration · "Freelancers, what's due on Dec 15?" (Riya, advance-tax deadline, hands full of groceries → voice note → task → reminder the day before → board Done)
+- 2026-12-15 · before-after · awareness · "Shop orders lost in the chat?" (Anwar debut, December rush: 400 unread messages → "Add to Shop: deliver 5 gift boxes on Saturday" → board add → boxes out on time)

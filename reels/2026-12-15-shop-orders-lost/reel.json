@@ -1,0 +1,148 @@
+{
+ "title": "Shop owners: your order book is 400 unread messages 😅 Before vs after #shorts",
+ "format": "before-after",
+ "funnel": "awareness",
+ "hook_type": "relatable pain (\"Before:\" chaos reveal)",
+ "publish_at": "2026-12-15T19:00:00+05:30",
+ "voice_style": "warm, witty Indian-English storyteller (Puck); a little exasperated in the 'before', calm and satisfied in the 'after', smiling on the last line",
+ "why_this_reel": "December is peak festive and year-end ordering for small shops, and Indian shops take a lot of orders over WhatsApp chats, where they get buried (coverage this season on SMBs handling the festive WhatsApp rush). The last three reels were mini-story, POV and voice-note (two awareness, one consideration), so this is an awareness reel in a format not used yet: before-after. It introduces Anwar (shop owner) from the recurring cast for the first time, a new persona, and shows two product moments not shown before: a shop order typed into the chat and a new card popping onto the board (add, not move). No price, no tax topic (used last reel). learnings.md has no data yet.",
+ "explain_en": "Scene 1 (shop, day): Anwar in his green shirt shrugs; on the right a big phone shakes, full of chat bubbles, with a red pulsing badge. Hook title: 'Shop orders lost in the chat?' Scene 2 (shop, day, big 'BEFORE'): Anwar thinks, paper slips float around, a stack of brown boxes wobbles, a yellow question bubble pops: a customer wanted five gift boxes by Saturday and nobody can find the message. Scene 3 (cream, big 'AFTER'): Anwar presents the TickOff WhatsApp chat on a phone at right: 'Add to Shop: deliver 5 gift boxes on Saturday' → '✅ Task added · Shop · Due Saturday'. Scene 4 (cream): the TickOff board, project Shop: a new highlighted card 'Deliver 5 gift boxes' (Sat) pops into Pending next to Restock biscuits / Call the supplier / Update price board / Pay electricity bill. Scene 5 (shop, sunset): Anwar hands over two gift boxes; a happy customer cheers, a heart floats up. Scene 6 (cream): CTA card 'Your orders, out of the chat and on one board.' with Start free / 14 days free · No card needed; Anwar cheers below, then the branded end card.",
+ "scenes": [
+  {
+   "bg": "shop",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "Shop orders lost in the **chat**?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"shake\"><g transform=\"translate(770 860)\"><rect x=\"-150\" y=\"-260\" width=\"300\" height=\"520\" rx=\"40\" fill=\"#1d2230\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-124\" y=\"-222\" width=\"248\" height=\"444\" rx=\"14\" fill=\"#e9f5ee\"/><rect x=\"-110\" y=\"-200\" width=\"200\" height=\"64\" rx=\"22\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-82 -168h144\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".35\"/><rect x=\"-90\" y=\"-120\" width=\"190\" height=\"64\" rx=\"22\" fill=\"#c9f2d4\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-62 -88h134\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".35\"/><rect x=\"-110\" y=\"-40\" width=\"220\" height=\"64\" rx=\"22\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-82 -8h164\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".35\"/><rect x=\"-90\" y=\"40\" width=\"190\" height=\"64\" rx=\"22\" fill=\"#c9f2d4\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-62 72h134\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".35\"/><rect x=\"-110\" y=\"120\" width=\"180\" height=\"64\" rx=\"22\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-82 152h124\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".35\"/></g></g><g class=\"pulse\"><g transform=\"translate(905 610)\"><circle r=\"62\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-26 -18h52M-26 2h52M-26 22h30\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g data-char=\"man\" data-x=\"320\" data-y=\"1760\" data-s=\"1\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#16a34a\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "voiceover": "December rush. And Anwar's order book? Four hundred unread messages."
+  },
+  {
+   "bg": "shop",
+   "time": "day",
+   "camera": "pan-left",
+   "big": "**Before**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(700 640) rotate(-12)\"><rect x=\"-60\" y=\"-40\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-36 -10h72M-36 12h50\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(900 820) rotate(10)\"><rect x=\"-60\" y=\"-40\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-36 -10h72M-36 12h50\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(620 900) rotate(6)\"><rect x=\"-60\" y=\"-40\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-36 -10h72M-36 12h50\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></g><g class=\"wobble\"><g transform=\"translate(780 1230)\"><rect x=\"-140\" y=\"-120\" width=\"140\" height=\"120\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"0\" y=\"-120\" width=\"140\" height=\"120\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-80\" y=\"-240\" width=\"160\" height=\"120\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70 -60h0M70 -60h0\" /></g></g><g class=\"pop\"><g transform=\"translate(330 640)\"><circle r=\"58\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-14 -20q14 -20 28 0q0 16 -14 22v12M0 30v2\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g data-char=\"man\" data-x=\"330\" data-y=\"1760\" data-s=\"1\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#16a34a\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "voiceover": "Somewhere in there, a customer asked for five gift boxes by Saturday. Who? When? No idea."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "big": "**After**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-x=\"255\" data-y=\"1800\" data-s=\"0.82\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#16a34a\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "phone": {
+    "pos": "right",
+    "chat": [
+     {
+      "from": "me",
+      "text": "Add to Shop: deliver 5 gift boxes on Saturday",
+      "time": "10:12"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Shop · Due Saturday",
+      "time": "10:12"
+     }
+    ]
+   },
+   "voiceover": "After. Every order goes to TickOff, right inside WhatsApp. Add to Shop, deliver five gift boxes on Saturday. Saved."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "board": {
+    "project": "Shop",
+    "pending": [
+     {
+      "t": "Restock biscuits",
+      "due": "Today",
+      "p": "Shop"
+     },
+     {
+      "t": "Call the supplier",
+      "due": "Thu",
+      "p": "Shop"
+     }
+    ],
+    "working": [
+     {
+      "t": "Update price board",
+      "due": "Fri",
+      "p": "Shop"
+     }
+    ],
+    "done": [
+     {
+      "t": "Pay electricity bill",
+      "p": "Home"
+     }
+    ],
+    "add": {
+     "col": "pending",
+     "t": "Deliver 5 gift boxes",
+     "due": "Sat",
+     "p": "Shop"
+    }
+   },
+   "voiceover": "And it lands on one clean board. Pending, working, done. Nothing buried in the chat anymore."
+  },
+  {
+   "bg": "shop",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><g transform=\"translate(560 1150)\"><rect x=\"-70\" y=\"-60\" width=\"140\" height=\"120\" rx=\"10\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -60v120M-70 0h140\" stroke=\"#ff6b6b\" stroke-width=\"16\"/><rect x=\"-70\" y=\"-60\" width=\"140\" height=\"120\" rx=\"10\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -60q-40 -50 -50 -10zM0 -60q40 -50 50 -10z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(560 1010) scale(.8)\"><rect x=\"-70\" y=\"-60\" width=\"140\" height=\"120\" rx=\"10\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -60v120M-70 0h140\" stroke=\"#ff6b6b\" stroke-width=\"16\"/><rect x=\"-70\" y=\"-60\" width=\"140\" height=\"120\" rx=\"10\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -60q-40 -50 -50 -10zM0 -60q40 -50 50 -10z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"float\"><g transform=\"translate(560 620)\"><path d=\"M0 40l-60 -60a35 35 0 0 1 60 -30a35 35 0 0 1 60 30z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"man\" data-x=\"280\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#16a34a\" data-pants=\"#1d2230\" data-skin=\"2\"></g><g data-char=\"woman\" data-x=\"830\" data-y=\"1760\" data-s=\"0.92\" data-pose=\"cheer\" data-flip=\"1\" data-shirt=\"#ffe066\" data-pants=\"#5b4cf0\" data-skin=\"3\"></g></svg>",
+   "voiceover": "Saturday, the boxes go out on time. The customer smiles. So does Anwar."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-x=\"540\" data-y=\"1800\" data-s=\"0.7\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#16a34a\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "cta": {
+    "line": "Your orders, out of the **chat** and on one board.",
+    "button": "Start free",
+    "points": "14 days free · No card needed"
+   },
+   "voiceover": "Running a shop? Try TickOff free for fourteen days. No card needed."
+  }
+ ],
+ "thumbnail": {
+  "text": "Shop orders lost in **chat**?"
+ },
+ "end_line": "Your orders, one WhatsApp message away.",
+ "caption": "Shop owners: is your order book just 400 unread messages? 😅\nSend each order to TickOff on WhatsApp. It becomes a task with a date on one clean board, so the December rush doesn't swallow it.\n\nHow do you keep track of customer orders right now? 👇\nStart free for 14 days (no card) → link in bio / tickoff.chat",
+ "first_comment": "Shop owners: what's the one order you'll never forget forgetting? 🙈",
+ "hashtags": [
+  "#tickoff",
+  "#smallbusiness",
+  "#shopowner",
+  "#whatsapp",
+  "#productivity",
+  "#todolist",
+  "#taskmanagement"
+ ],
+ "claims_check": [
+  {
+   "claim": "Messages like 'Add to <Project>: <task> on <day>' become a task under that project with the date",
+   "source": "CLAUDE.md product section (from https://tickoff.chat, checked 2026-12-07). Live re-check FAILED on 2026-12-14: fetch permission for tickoff.chat not answered in the unattended run – please verify before posting"
+  },
+  {
+   "claim": "One board with Pending / Working / Done and projects",
+   "source": "https://tickoff.chat (checked 2026-12-07); live re-check failed 2026-12-14"
+  },
+  {
+   "claim": "Works inside WhatsApp",
+   "source": "https://tickoff.chat (checked 2026-12-07); live re-check failed 2026-12-14"
+  },
+  {
+   "claim": "14 days free, no card needed",
+   "source": "https://tickoff.chat (Price, checked 2026-12-07); live re-check failed 2026-12-14"
+  },
+  {
+   "claim": "(context, not stated in the reel) Small Indian shops take many festive-season orders over WhatsApp",
+   "source": "https://t2online.in/tech/tech-news/whatsapp-tools-aim-to-help-smbs-handle-festive-rush/2008628 ; https://bwretailworld.com/sector/e-commerce-marketplaces/80-of-festive-whatsapp-orders-came-from-new-shoppers (searched 2026-12-14)"
+  }
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Only product features from the TickOff description (project tasks with dates via a WhatsApp message, the Pending/Working/Done board, 14-day free trial with no card); no price; '400 unread messages' is the fictional character's story, not a statistic; Anwar, the customer and all tasks are fictional, no real names or numbers; no user counts, ratings or testimonials; WhatsApp named only as where TickOff works, no logo, no affiliation implied; no competitors; 'December rush' is a neutral shopping season (no religion); no misleading urgency. Note: the live tickoff.chat re-check could not run this time (fetch permission not answered)."
+ }
+}
