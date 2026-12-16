@@ -1,0 +1,20 @@
+{
+ "at": "2026-12-16T08:17:55+00:00",
+ "status": "scheduled",
+ "posts": [
+  {
+   "id": "4c94fa76f8",
+   "status": "scheduled",
+   "platform": "Instagram",
+   "username": "tickoff.chat",
+   "at_iso": "2026-12-17T13:30:00Z"
+  },
+  {
+   "id": "d86383b9a4",
+   "status": "scheduled",
+   "platform": "YouTube",
+   "username": "TickOff",
+   "at_iso": "2026-12-17T13:30:00Z"
+  }
+ ]
+}
