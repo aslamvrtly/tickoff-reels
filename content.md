@@ -55,3 +55,4 @@ Rotate formats (never the same one twice in a row). Each reel = one idea, one "a
 - 2026-12-11 · pov · awareness · "POV: You're in charge of the wedding" (Sam, wedding season: Wedding project → What's due today? → reminder → board)
 - 2026-12-13 · voice-note · consideration · "Freelancers, what's due on Dec 15?" (Riya, advance-tax deadline, hands full of groceries → voice note → task → reminder the day before → board Done)
 - 2026-12-15 · before-after · awareness · "Shop orders lost in the chat?" (Anwar debut, December rush: 400 unread messages → "Add to Shop: deliver 5 gift boxes on Saturday" → board add → boxes out on time)
+- 2026-12-17 · feature · consideration · "Exam week and zero plan?" (Meera debut, December exam season: texts 2 Exams tasks at night → 7:30 morning list lock screen → "What's due today?" → board Pending→Done)

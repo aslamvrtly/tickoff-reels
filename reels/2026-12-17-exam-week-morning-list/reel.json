@@ -1,0 +1,182 @@
+{
+ "title": "Exam week and zero plan? Try this the night before 📚 #shorts",
+ "format": "feature",
+ "funnel": "consideration",
+ "hook_type": "relatable pain question (exam week panic)",
+ "publish_at": "2026-12-17T19:00:00+05:30",
+ "voice_style": "warm, upbeat Indian-English storyteller talking to one student; a little dramatic on the panic, calm and relieved on the morning list (Puck)",
+ "why_this_reel": "Mid-December is exam season for lots of Indian students (semester exams in colleges, school pre-boards, UGC NET running this month), so 'exam week, zero plan' is instantly relatable this week. The last reel was a before-after (awareness) and three of four reels so far were awareness, so this is a consideration reel in a new format, feature: it spotlights the morning task list, which no reel has shown yet, plus 'What's due today?' answered with a numbered list. Debuts Meera (student) from the recurring cast. learnings.md has no data yet.",
+ "explain_en": "Scene 1 (room, night): Meera in her coral top thinks beside a desk with a tall wobbling stack of six books, a desk lamp and a shaking alarm clock. Hook title: 'Exam week and **zero** plan?' Scene 2 (cream): Meera presents a phone with the TickOff WhatsApp chat: she sends 'Add to Exams: revise Chemistry chapter 4 tomorrow', TickOff replies '✅ Task added · Exams · Due tomorrow', then a second task (Physics past paper) is added the same way. Scene 3 (cream): lock screen, Friday 18 December, 7:30, with TickOff's morning message 'Good morning! ☀️ 3 tasks due today'. Scene 4 (cream): the chat continues: 'What's due today?' → '📋 Due today (3): 1. Revise Chemistry ch. 4  2. Physics past paper  3. Return library books'. Scene 5 (cream): the TickOff board, project Exams; the card 'Revise Chemistry ch. 4' flies from Pending to Done. Scene 6 (cream): CTA card 'Exam week, sorted the **night before**.' with Start free / 14 days free · No card needed, Meera cheering below, then the branded end card.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Exam week and **zero** plan?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"560\" y=\"1180\" width=\"460\" height=\"40\" rx=\"8\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M600 1220v250M980 1220v250\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><g class=\"slide-d\"><g><rect x=\"620\" y=\"1130\" width=\"230\" height=\"50\" rx=\"8\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"634\" y=\"1072\" width=\"230\" height=\"50\" rx=\"8\" fill=\"#16a34a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"620\" y=\"1014\" width=\"230\" height=\"50\" rx=\"8\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"634\" y=\"956\" width=\"230\" height=\"50\" rx=\"8\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"620\" y=\"898\" width=\"230\" height=\"50\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"634\" y=\"840\" width=\"230\" height=\"50\" rx=\"8\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><path d=\"M930 1180v-200l-60 -60\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M820 900l100 -60 40 80z\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><g class=\"shake\"><g transform=\"translate(260 640)\"><circle r=\"85\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 0v-50M0 0l35 20\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-70 -70l-25 -25M70 -70l25 -25\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\"/></g></g><g data-char=\"girl\" data-x=\"330\" data-y=\"1760\" data-s=\"1\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#ff6b6b\" data-pants=\"#1d2230\"></g></svg>",
+   "voiceover": "Exam week. Five subjects. One very tired brain. And Meera's plan for tomorrow? Panic."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"girl\" data-x=\"255\" data-y=\"1800\" data-s=\"0.82\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#ff6b6b\" data-pants=\"#1d2230\"></g></svg>",
+   "phone": {
+    "pos": "right",
+    "chat": [
+     {
+      "from": "me",
+      "text": "Add to Exams: revise Chemistry chapter 4 tomorrow",
+      "time": "22:10"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Exams · Due tomorrow",
+      "time": "22:10"
+     },
+     {
+      "from": "me",
+      "text": "Add to Exams: Physics past paper tomorrow",
+      "time": "22:11"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Exams · Due tomorrow",
+      "time": "22:11"
+     }
+    ]
+   },
+   "voiceover": "So tonight, she texts TickOff on WhatsApp. Add to Exams, revise chemistry chapter four tomorrow. Then the physics paper."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "phone": {
+    "pos": "center",
+    "screen": "lock",
+    "clock": "7:30",
+    "date": "Friday, 18 December",
+    "notifs": [
+     {
+      "title": "TickOff",
+      "time": "7:30",
+      "text": "Good morning! ☀️ 3 tasks due today"
+     }
+    ]
+   },
+   "voiceover": "Next morning, before her chai, the day is already waiting. A morning list, right on her phone."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "phone": {
+    "pos": "center",
+    "chat": [
+     {
+      "from": "me",
+      "text": "What's due today?",
+      "time": "7:32"
+     },
+     {
+      "from": "bot",
+      "text": "📋 Due today (3):\n1. Revise Chemistry ch. 4\n2. Physics past paper\n3. Return library books",
+      "time": "7:32"
+     }
+    ]
+   },
+   "voiceover": "Want the details? Just ask. What's due today? Three things. No guessing."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "board": {
+    "project": "Exams",
+    "pending": [
+     {
+      "t": "Revise Chemistry ch. 4",
+      "due": "Today",
+      "p": "Exams"
+     },
+     {
+      "t": "Return library books",
+      "due": "Today",
+      "p": "Personal"
+     }
+    ],
+    "working": [
+     {
+      "t": "Physics past paper",
+      "due": "Today",
+      "p": "Exams"
+     }
+    ],
+    "done": [
+     {
+      "t": "Maths formula sheet",
+      "p": "Exams"
+     }
+    ],
+    "move": {
+     "t": "Revise Chemistry ch. 4",
+     "to": "done"
+    }
+   },
+   "voiceover": "Then, one by one, they move to done. Chemistry? Ticked off."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"girl\" data-x=\"540\" data-y=\"1800\" data-s=\"0.7\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#ff6b6b\" data-pants=\"#1d2230\"></g></svg>",
+   "cta": {
+    "line": "Exam week, sorted the **night before**.",
+    "button": "Start free",
+    "points": "14 days free · No card needed"
+   },
+   "voiceover": "Exam week, sorted the night before. Try TickOff free for fourteen days."
+  }
+ ],
+ "thumbnail": {
+  "text": "Exam week, **zero** plan?"
+ },
+ "end_line": "Plan tonight. Wake up to your list.",
+ "caption": "Exam week and zero plan? 📚\nText your tasks to TickOff on WhatsApp the night before, and your morning list is waiting when you wake up.\n\nWhich subject are you leaving for the last night? 👇\nStart free for 14 days (no card) → link in bio / tickoff.chat",
+ "first_comment": "What's the ONE task you'd send TickOff tonight? ✍️",
+ "hashtags": [
+  "#tickoff",
+  "#studentlife",
+  "#examweek",
+  "#productivity",
+  "#todolist",
+  "#whatsapp",
+  "#reminders"
+ ],
+ "claims_check": [
+  {
+   "claim": "Messages like 'Add to <Project>: <task> <day>' become a task under that project with the date",
+   "source": "CLAUDE.md product section (from https://tickoff.chat). Live re-check FAILED on 2026-12-16: tickoff.chat is not on this session's network allowlist and the fetch permission was not answered in the unattended run – please verify before posting"
+  },
+  {
+   "claim": "Morning task list sent on WhatsApp",
+   "source": "CLAUDE.md product section ('Morning task list') from https://tickoff.chat; live re-check failed 2026-12-16"
+  },
+  {
+   "claim": "Ask 'What's due today?' and get the list",
+   "source": "CLAUDE.md product section from https://tickoff.chat; live re-check failed 2026-12-16"
+  },
+  {
+   "claim": "One board with Pending / Working / Done and projects",
+   "source": "CLAUDE.md product section from https://tickoff.chat; live re-check failed 2026-12-16"
+  },
+  {
+   "claim": "14 days free, no card needed",
+   "source": "CLAUDE.md product section (Price) from https://tickoff.chat; live re-check failed 2026-12-16"
+  },
+  {
+   "claim": "(context, not stated in the reel) December is exam season for many Indian students",
+   "source": "https://www.careerindia.com/news/ugc-net-december-2026-exam-guidelines-checklist-csir-net-board-deadlines-011-70097.html (searched 2026-12-16)"
+  }
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Only product features from the TickOff description (project tasks with dates by WhatsApp message, morning task list, 'What's due today?', the Pending/Working/Done board, 14-day free trial with no card); no price; the 7:30 morning message is outside the 22:00–07:00 quiet hours; the 22:10 messages are sent BY Meera (TickOff's reply to a user message, not a scheduled ping). Meera, her subjects and tasks are fictional; no real names, numbers, schools or exam boards; no user counts, ratings or testimonials; no study-result or grade claims; WhatsApp named only as where TickOff works, no logo, no affiliation implied; no competitors; no urgency. Note: the live tickoff.chat re-check could not run (host not allowed in this session)."
+ }
+}
