@@ -1,0 +1,166 @@
+{
+ "title": "Stop buying a 2027 diary 📓 (do this instead) #shorts",
+ "format": "myth-buster",
+ "funnel": "awareness",
+ "hook_type": "stop doing X (timely: New Year diary/planner shopping)",
+ "publish_at": "2026-12-19T19:00:00+05:30",
+ "voice_style": "warm, witty Indian-English friend letting you in on a truth; playful and a little teasing on the diary, calm and confident on the fix (voice Puck)",
+ "why_this_reel": "Last reel was a consideration 'feature' reel, so this is awareness, and myth-buster is the one awareness format not used yet. Timing: the last two weeks of December are when people buy new diaries and planners and make New Year plans, and the Christmas/New Year long weekends are coming. The myth ('a new diary will fix next year / I failed because I'm lazy') leads straight into TickOff's core idea from the idea bank ('Why most to-do apps fail: you have to remember to open them') without naming any product. Sam (busy professional) leads a reel for the first time; the 'used until January ninth' joke is relatable and new on the page.",
+ "explain_en": "Scene 1 (desk, night): a shiny new purple diary pops in with sparkles; Sam (blue shirt) points at it. Hook on screen: 'Stop buying a 2027 diary'. Scene 2 (desk, day): this year's diary lies open – one page written, the other blank; a yellow '!' floats; Sam shrugs. Big text 'Until Jan 9'. Scene 3 (room, night): the diary sits closed on a shelf, gathering dust with 'zzz' floating up; Sam thinks. Big text 'Not lazy' – the real reason lists fail is that you have to remember to open them. Scene 4 (cream): Sam presents the TickOff WhatsApp chat: 'Add to Work: send the January plan on Monday' → '✅ Task added · Work · Due Monday'. Scene 5: the TickOff board, Work project – the card 'Send the January plan · Mon' pops into Pending next to 'Review Q4 numbers', 'Year-end report' and a done 'Secret Santa gift'. Scene 6: lock screen, Monday 4 January, 8:00 morning list + 9:00 reminder for the January plan. Scene 7: CTA card 'Your 2027 to-dos, one WhatsApp message away.' – Start free, 14 days free · No card needed – with Sam cheering, then the branded end card.",
+ "scenes": [
+  {
+   "bg": "desk",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Stop buying a **2027** diary",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(360 1050) rotate(-8)\"><rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"22\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-150\" y=\"-200\" width=\"50\" height=\"400\" rx=\"14\" fill=\"#3b2fc0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M80 -200v150l25 -20 25 20v-150\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(160 830)\"><path d=\"M0 -40L12.0 -12.0L40 0L12.0 12.0L0 40L-12.0 12.0L-40 0L-12.0 -12.0z\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(560 800)\"><path d=\"M0 -30L9.0 -9.0L30 0L9.0 9.0L0 30L-9.0 9.0L-30 0L-9.0 -9.0z\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(560 1250)\"><path d=\"M0 -26L7.8 -7.8L26 0L7.8 7.8L0 26L-7.8 7.8L-26 0L-7.8 -7.8z\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"man\" data-x=\"790\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"point\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "voiceover": "Stop. Before you buy a shiny new diary for twenty twenty-seven…"
+  },
+  {
+   "bg": "desk",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "Until **Jan 9**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><g transform=\"translate(360 1090)\"><path d=\"M-300 -190Q-150 -220 0 -190V190Q-150 160 -300 190z\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M300 -190Q150 -220 0 -190V190Q150 160 300 190z\" fill=\"#fff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-250 -120h200M-250 -70h170M-250 -20h190M-250 30h120\" stroke=\"#5b4cf0\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M50 -120h200M50 -70h200M50 -20h200M50 30h200M50 80h200\" stroke=\"#e6e0d2\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(700 860)\"><circle r=\"44\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -20v24M0 20v2\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g data-char=\"man\" data-x=\"850\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"shrug\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "voiceover": "Remember this year's? Sam used his until January ninth. The rest? Blank pages."
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "pan-left",
+   "big": "**Not** lazy",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"80\" y=\"1180\" width=\"560\" height=\"40\" rx=\"8\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M130 1220v230M590 1220v230\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><g transform=\"translate(360 1110)\"><rect x=\"-170\" y=\"-70\" width=\"340\" height=\"70\" rx=\"12\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-150 -50h300\" stroke=\"#fff\" stroke-width=\"6\" opacity=\".5\"/></g><g class=\"float\"><path d=\"M300 940h50l-50 50h50M390 860h36l-36 36h36M450 800h26l-26 26h26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"blink\"><path d=\"M220 1010l-20 -30M360 990v-36M500 1010l20 -30\" stroke=\"#9b6845\" stroke-width=\"8\" stroke-linecap=\"round\"/></g><g data-char=\"man\" data-x=\"830\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "voiceover": "Here's the thing. Your list didn't fail because you're lazy. It failed because you had to remember to open it."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-x=\"200\" data-y=\"1800\" data-s=\"0.8\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "phone": {
+    "pos": "right",
+    "chat": [
+     {
+      "from": "me",
+      "text": "Add to Work: send the January plan on Monday",
+      "time": "21:15"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Work · Due Monday",
+      "time": "21:15"
+     }
+    ]
+   },
+   "voiceover": "So keep your to-dos where you already are. Sam texts TickOff on WhatsApp. Add to Work, send the January plan on Monday."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "board": {
+    "project": "Work",
+    "pending": [
+     {
+      "t": "Review Q4 numbers",
+      "due": "Today",
+      "p": "Work"
+     }
+    ],
+    "working": [
+     {
+      "t": "Year-end report",
+      "due": "Thu",
+      "p": "Work"
+     }
+    ],
+    "done": [
+     {
+      "t": "Secret Santa gift",
+      "p": "Work"
+     }
+    ],
+    "add": {
+     "col": "pending",
+     "t": "Send the January plan",
+     "due": "Mon",
+     "p": "Work"
+    }
+   },
+   "voiceover": "Boom. A task on his board, under Work, due Monday."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "phone": {
+    "pos": "center",
+    "screen": "lock",
+    "clock": "8:00",
+    "date": "Monday, 4 January",
+    "notifs": [
+     {
+      "title": "TickOff",
+      "time": "8:00",
+      "text": "Good morning, Sam! ☀️ 2 tasks due today"
+     },
+     {
+      "title": "TickOff",
+      "time": "9:00",
+      "text": "⏰ Reminder! Your task “Send the January plan” is due today."
+     }
+    ]
+   },
+   "voiceover": "And on Monday morning, TickOff reminds him. No diary to open."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-x=\"540\" data-y=\"1800\" data-s=\"0.7\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "cta": {
+    "line": "Your 2027 to-dos, one **WhatsApp** message away.",
+    "button": "Start free",
+    "points": "14 days free · No card needed"
+   },
+   "voiceover": "New year, same chat. Try TickOff free for fourteen days."
+  }
+ ],
+ "thumbnail": {
+  "text": "Stop buying a **2027** diary"
+ },
+ "end_line": "New year. Same chat. Nothing to remember to open.",
+ "caption": "Stop buying a 2027 diary 📓\nYour list never failed because you were lazy. It failed because you had to remember to open it. So keep your to-dos in the chat you open anyway: text TickOff on WhatsApp.\n\nBe honest: when did your last diary go blank? 👇\nStart free for 14 days (no card) → link in bio / tickoff.chat",
+ "first_comment": "What's the first 2027 task you'd send TickOff? ✍️",
+ "hashtags": [
+  "#tickoff",
+  "#newyear2027",
+  "#productivity",
+  "#todolist",
+  "#whatsapp",
+  "#worksmarter",
+  "#reminders"
+ ],
+ "claims_check": [
+  {
+   "claim": "Messages like 'Add to Work: send the January plan on Monday' become a task under that project with the due date",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-18 (tickoff.chat blocked by this session's network allowlist and the fetch permission went unanswered in the unattended run) – please verify before posting"
+  },
+  {
+   "claim": "Tasks show on one board with Pending / Working / Done and projects",
+   "source": "CLAUDE.md product section from https://tickoff.chat; live re-check FAILED 2026-12-18 (tickoff.chat blocked by this session's network allowlist and the fetch permission went unanswered in the unattended run) – please verify before posting"
+  },
+  {
+   "claim": "Morning task list and a reminder before/when the task is due",
+   "source": "CLAUDE.md product section from https://tickoff.chat; live re-check FAILED 2026-12-18 (tickoff.chat blocked by this session's network allowlist and the fetch permission went unanswered in the unattended run) – please verify before posting"
+  },
+  {
+   "claim": "14 days free, no card needed",
+   "source": "CLAUDE.md product section (Price) from https://tickoff.chat; live re-check FAILED 2026-12-18 (tickoff.chat blocked by this session's network allowlist and the fetch permission went unanswered in the unattended run) – please verify before posting"
+  },
+  {
+   "claim": "(context, not stated in the reel) Christmas and New Year long weekends in late December 2026",
+   "source": "https://www.freepressjournal.in/lifestyle/planning-christmas-or-new-year-holiday-check-december-2026-long-weekends-in-india (searched 2026-12-18)"
+  }
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Myth-buster about habits, not about any product: no diary/planner/app brand named or shown, no competitor mocked. Only TickOff features from the product description (project task by WhatsApp message, board, morning list, reminder, 14-day free trial with no card); no price. 'Sam used his until January ninth' is a fictional story beat, not a statistic; no user counts, ratings, reviews or testimonials. 8:00 and 9:00 notifications are outside the 22:00–07:00 quiet hours; the 21:15 chat is sent by Sam. 4 January 2027 is a Monday. WhatsApp named only as where TickOff works; no logo, no affiliation implied. 'Secret Santa gift' is a neutral office tradition card. No urgency, no real names or numbers. Note: the live tickoff.chat re-check could not run today (host not allowed in this session)."
+ }
+}

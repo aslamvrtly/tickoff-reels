@@ -56,3 +56,4 @@ Rotate formats (never the same one twice in a row). Each reel = one idea, one "a
 - 2026-12-13 · voice-note · consideration · "Freelancers, what's due on Dec 15?" (Riya, advance-tax deadline, hands full of groceries → voice note → task → reminder the day before → board Done)
 - 2026-12-15 · before-after · awareness · "Shop orders lost in the chat?" (Anwar debut, December rush: 400 unread messages → "Add to Shop: deliver 5 gift boxes on Saturday" → board add → boxes out on time)
 - 2026-12-17 · feature · consideration · "Exam week and zero plan?" (Meera debut, December exam season: texts 2 Exams tasks at night → 7:30 morning list lock screen → "What's due today?" → board Pending→Done)
+- 2026-12-19 · myth-buster · awareness · "Stop buying a 2027 diary" (Sam leads, New Year diary season: last diary used until Jan 9 → lists fail because you must remember to open them → "Add to Work: send the January plan on Monday" → board add → Monday 4 Jan reminder)
