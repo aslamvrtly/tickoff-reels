@@ -1,0 +1,159 @@
+{
+ "title": "Do this before you log off for the holidays 🏖️ #shorts",
+ "format": "tip",
+ "funnel": "awareness",
+ "hook_type": "timely instruction (\"Do this before you log off\")",
+ "publish_at": "2026-12-21T19:00:00+05:30",
+ "voice_style": "warm, easy Indian-English friend sharing a genuinely useful tip; light and teasing on the 3 AM worry, relaxed and smiling on the beach (voice Puck)",
+ "why_this_reel": "Formats used so far: mini-story, pov, voice-note, before-after, feature, myth-buster, so the awareness 'tip' format is next (last reel was myth-buster; no conversion reel needed until the live site can be re-checked). Timing: it posts on Monday 21 December, the week most people wind down for the Christmas–New Year holidays and long weekends, and freelancers in particular go on leave with January work still in their heads. The tip (a two-minute brain dump before logging off) is a genuine habit from the idea bank ('Brain dump: empty your head…'), and TickOff makes it one message per task. Riya (freelancer) returns after a week off screen; new chat examples (Acme invoice, Website contact form) and a beach payoff, no lock screen this time so it doesn't repeat the last reel's Monday-4-January reminder.",
+ "explain_en": "Scene 1 (desk, sunset): Riya (purple shirt) points at a red suitcase sliding in and her laptop popping up. Hook: 'Do this before you log off'. Scene 2 (room, night): Riya lies awake thinking; three sticky notes float over the bed and a yellow '!' shakes – the 'Did I send that invoice?' holiday worry. Scene 3 (desk, day): big text 'Brain dump' – two sticky notes drift down into a phone. Scene 4 (cream): Riya presents the TickOff WhatsApp chat: 'Add to Acme: send the invoice on 4 Jan' → '✅ Task added · Acme · Due Mon 4 Jan', then 'Add to Website: fix the contact form on 5 Jan' → '✅ Task added · Website · Due Tue 5 Jan'. Scene 5: the TickOff board (All tasks): 'Send the invoice · Mon' already in Pending, 'Fix the contact form · Tue' pops in; done card 'Wrap up 2026 files'. Scene 6 (sea, sunset): Riya cheers under a yellow beach umbrella – TickOff will remind her on the fourth. Scene 7: CTA card 'Log off properly. Your January waits in one WhatsApp chat.' – Start free, 14 days free · No card needed – Riya waving, then the branded end card.",
+ "scenes": [
+  {
+   "bg": "desk",
+   "time": "sunset",
+   "camera": "zoom-in",
+   "title": "Do this **before** you log off",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-l\"><g transform=\"translate(250 1250)\"><rect x=\"-120\" y=\"-150\" width=\"240\" height=\"300\" rx=\"30\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-50 -150v-50h100v50\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-60 -110v220M60 -110v220\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-70\" cy=\"170\" r=\"22\" fill=\"#1d2230\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"70\" cy=\"170\" r=\"22\" fill=\"#1d2230\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(560 1250)\"><rect x=\"-130\" y=\"-170\" width=\"260\" height=\"170\" rx=\"14\" fill=\"#1d2230\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-105\" y=\"-148\" width=\"210\" height=\"125\" rx=\"6\" fill=\"#9fd3f2\"/><rect x=\"-170\" y=\"0\" width=\"340\" height=\"28\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"woman\" data-x=\"860\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"point\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "voiceover": "Logging off for the holidays? Do this one thing first."
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "big": "**3 AM**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"90\" y=\"1300\" width=\"560\" height=\"120\" rx=\"20\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"90\" y=\"1240\" width=\"160\" height=\"80\" rx=\"30\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"70\" y=\"1180\" width=\"40\" height=\"280\" rx=\"10\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"630\" y=\"1260\" width=\"40\" height=\"200\" rx=\"10\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g class=\"float\"><g transform=\"translate(260 820) rotate(-10)\"><rect x=\"-70\" y=\"-70\" width=\"140\" height=\"140\" rx=\"10\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-40 -25h80M-40 5h60M-40 35h70\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g transform=\"translate(470 760) rotate(8)\"><rect x=\"-70\" y=\"-70\" width=\"140\" height=\"140\" rx=\"10\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-40 -25h80M-40 5h60M-40 35h70\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g transform=\"translate(380 1010) rotate(4)\"><rect x=\"-70\" y=\"-70\" width=\"140\" height=\"140\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-40 -25h80M-40 5h60M-40 35h70\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g><g class=\"shake\"><g transform=\"translate(600 980)\"><circle r=\"44\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -20v24M0 20v2\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g data-char=\"woman\" data-x=\"860\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "voiceover": "Otherwise your break looks like this. Lights off, and your brain whispers, did I send that invoice?"
+  },
+  {
+   "bg": "desk",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "Brain **dump**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-d\"><g transform=\"translate(330 900)\"><g transform=\"translate(0 0) rotate(-6)\"><rect x=\"-70\" y=\"-70\" width=\"140\" height=\"140\" rx=\"10\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-40 -25h80M-40 5h60M-40 35h70\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g></g><g class=\"slide-d\"><g transform=\"translate(470 820)\"><g transform=\"translate(0 0) rotate(7)\"><rect x=\"-70\" y=\"-70\" width=\"140\" height=\"140\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-40 -25h80M-40 5h60M-40 35h70\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g></g><g class=\"pop\"><g transform=\"translate(400 1260)\"><rect x=\"-110\" y=\"-190\" width=\"220\" height=\"380\" rx=\"34\" fill=\"#1d2230\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-88\" y=\"-160\" width=\"176\" height=\"310\" rx=\"16\" fill=\"#ffffff\"/><rect x=\"-70\" y=\"-120\" width=\"120\" height=\"40\" rx=\"14\" fill=\"#5b4cf0\"/><rect x=\"-50\" y=\"-60\" width=\"120\" height=\"40\" rx=\"14\" fill=\"#16a34a\"/></g></g><g data-char=\"woman\" data-x=\"830\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "voiceover": "The tip: a two-minute brain dump. Everything waiting for January, out of your head."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"woman\" data-x=\"200\" data-y=\"1800\" data-s=\"0.8\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "phone": {
+    "pos": "right",
+    "chat": [
+     {
+      "from": "me",
+      "text": "Add to Acme: send the invoice on 4 Jan",
+      "time": "18:02"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Acme · Due Mon 4 Jan",
+      "time": "18:02"
+     },
+     {
+      "from": "me",
+      "text": "Add to Website: fix the contact form on 5 Jan",
+      "time": "18:03"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Website · Due Tue 5 Jan",
+      "time": "18:03"
+     }
+    ]
+   },
+   "voiceover": "Riya just texts TickOff on WhatsApp. Add to Acme, send the invoice on the fourth. Add to Website, fix the contact form."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "board": {
+    "pending": [
+     {
+      "t": "Send the invoice",
+      "due": "Mon",
+      "p": "Acme"
+     }
+    ],
+    "working": [
+     {
+      "t": "Logo drafts",
+      "due": "Wed",
+      "p": "Acme"
+     }
+    ],
+    "done": [
+     {
+      "t": "Wrap up 2026 files",
+      "p": "Website"
+     }
+    ],
+    "add": {
+     "col": "pending",
+     "t": "Fix the contact form",
+     "due": "Tue",
+     "p": "Website"
+    }
+   },
+   "voiceover": "Two messages. Both on her board, with dates. Head empty."
+  },
+  {
+   "bg": "sea",
+   "time": "sunset",
+   "camera": "pan-right",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(330 1660)\"><path d=\"M0 0V-430\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-260 -380Q0 -600 260 -380Z\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-90 -440Q0 -560 90 -440\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"10\"/></g><g data-char=\"woman\" data-x=\"800\" data-y=\"1780\" data-s=\"0.9\" data-pose=\"cheer\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "voiceover": "TickOff reminds her when it's due. Till then? A proper holiday."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"woman\" data-x=\"540\" data-y=\"1800\" data-s=\"0.7\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "cta": {
+    "line": "Log off properly. Your January waits in one **WhatsApp** chat.",
+    "button": "Start free",
+    "points": "14 days free · No card needed"
+   },
+   "voiceover": "Log off properly. Try TickOff free for fourteen days."
+  }
+ ],
+ "thumbnail": {
+  "text": "Do this **before** you log off"
+ },
+ "end_line": "Empty your head. Enjoy the break.",
+ "caption": "Logging off for the holidays? Do this first 🏖️\nTwo-minute brain dump: send every January task to TickOff on WhatsApp, with a date. Your head stays on holiday, your tasks stay on the board.\n\nWhat's the one work thought that always follows you on leave? 👇\nStart free for 14 days (no card) → link in bio / tickoff.chat",
+ "first_comment": "Brain dump time: what's the first task on your January list? ✍️",
+ "hashtags": [
+  "#tickoff",
+  "#productivity",
+  "#freelancer",
+  "#todolist",
+  "#whatsapp",
+  "#worksmarter",
+  "#holidays"
+ ],
+ "claims_check": [
+  {
+   "claim": "Messages like 'Add to Acme: send the invoice on 4 Jan' become a task under that project with the due date",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-20 (fetch permission went unanswered in the unattended run) – please verify before posting"
+  },
+  {
+   "claim": "Tasks show on one board with Pending / Working / Done and projects",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-20 – please verify before posting"
+  },
+  {
+   "claim": "Reminders when tasks are due",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-20 – please verify before posting"
+  },
+  {
+   "claim": "14 days free, no card needed",
+   "source": "CLAUDE.md product section (Price, from https://tickoff.chat); live re-check FAILED 2026-12-20 – please verify before posting"
+  },
+  {
+   "claim": "(context, not stated in the reel) late-December holiday / year-end wind-down week in India",
+   "source": "https://traveltriangle.com/blog/festivals-in-december-in-india and https://www.indiabonds.com/kuchbhi/when-is-christmas/ (searched 2026-12-20)"
+  }
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Habit tip, no statistics or factual non-product claims (the 'two-minute brain dump' is advice, not a study claim). Only TickOff features from the product description (project task by WhatsApp message, board with projects, reminders, 14-day free trial with no card); no price, no urgency, no offer. 'Holidays' kept neutral (no religious content). Riya is a fictional story character; no user counts, ratings, reviews or testimonials. Acme/Website are generic project names; no real names or numbers. WhatsApp named only as where TickOff works; no logo, no affiliation implied; no competitor named. 4 Jan 2027 is a Monday and 5 Jan a Tuesday; chat sent at 18:02, outside quiet hours. Note: the live tickoff.chat re-check could not run today."
+ }
+}
