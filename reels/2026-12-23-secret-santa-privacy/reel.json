@@ -1,0 +1,164 @@
+{
+ "title": "Does TickOff read my WhatsApp chats? 🤫 (Secret Santa edition) #shorts",
+ "format": "objection",
+ "funnel": "consideration",
+ "hook_type": "relatable question (the privacy doubt people actually ask)",
+ "publish_at": "2026-12-23T19:00:00+05:30",
+ "voice_style": "warm, playful Indian-English friend letting you in on a secret; conspiratorial and light on the 'top secret gift plan', calm and reassuring on the honest answer, a small smile on the payoff (voice Puck)",
+ "why_this_reel": "Last reel was a 'tip' (awareness), and 5 of the 7 reels so far were awareness, so a consideration reel is due; 'objection' has never been used. The most natural doubt about a WhatsApp task manager is 'Does it read my chats?', and the idea bank answers it straight from the product description: TickOff only sees messages sent to its own number and asks before deleting anything. Timing: it posts Wednesday 23 December, office Secret Santa week in India (gift exchanges at year-end office parties are widely covered in Indian media every December), so the 'secret' gift plan makes privacy funny and concrete instead of a dry FAQ. Sam returns (he had a 'Secret Santa gift' card on his board on 19 Dec, so this pays it off). New hook, new chat example (Personal project, Thursday), first evening 'due tomorrow' reminder.",
+ "explain_en": "Scene 1 (office desk, day): a big purple gift box with a yellow bow pops up; Sam (blue shirt) scratches his head next to a floating question mark. Hook: 'Does it read my chats?'. Scene 2 (room, night): three chat bubbles float up from below (family group, office group, gift plan) and a yellow padlock pulses; big text 'Top secret'; Sam shrugs. Scene 3 (cream): Sam presents the TickOff WhatsApp chat: 'Add to Personal: buy the Secret Santa gift on Thursday' → '✅ Task added · Personal · Due Thursday' – the voice says TickOff only sees messages sent to its own number. Scene 4: the TickOff board; 'Buy Secret Santa gift · Thu' pops into Pending next to his other tasks – 'your groups, your gossip, your surprises? Untouched. And it asks before deleting anything.' Scene 5: lock screen, Wednesday 7:00 PM: '⏰ Reminder! Your task “Buy the Secret Santa gift” is due tomorrow.' Scene 6 (office, sunset): Sam hands over the gift, a sparkle pulses, his colleague (green shirt) is amazed – nobody guesses it was him. Scene 7: CTA card 'Your chats stay yours. Your to-dos, one WhatsApp message away.' – Start free, 14 days free · No card needed – Sam cheering, then the branded end card.",
+ "scenes": [
+  {
+   "bg": "desk",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "Does it read **my** chats?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(330 1200) scale(1)\"><rect x=\"-150\" y=\"-110\" width=\"300\" height=\"230\" rx=\"16\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-175\" y=\"-170\" width=\"350\" height=\"70\" rx=\"14\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-25\" y=\"-170\" width=\"50\" height=\"290\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -172C-40 -250 -130 -240 -100 -190C-80 -170 -30 -172 0 -172C30 -172 80 -170 100 -190C130 -240 40 -250 0 -172z\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(560 760)\"><circle r=\"54\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-18 -16Q-18 -36 2 -36Q22 -36 22 -18Q22 -4 4 4V16M4 30v2\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g data-char=\"man\" data-x=\"820\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "voiceover": "Sam is the office Secret Santa this year. But before trying TickOff, he has one question. Does it read my chats?"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "pan-left",
+   "big": "**Top** secret",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><g transform=\"translate(220 880) rotate(-6)\"><rect x=\"-120\" y=\"-55\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70 -10h140M-70 20h90\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g transform=\"translate(500 1000) rotate(5)\"><rect x=\"-120\" y=\"-55\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70 -10h140M-70 20h90\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g transform=\"translate(230 1120) rotate(-3)\"><rect x=\"-120\" y=\"-55\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70 -10h140M-70 20h90\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(480 1250)\"><rect x=\"-60\" y=\"-50\" width=\"120\" height=\"100\" rx=\"14\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-36 -50v-30a36 36 0 0 1 72 0v30\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cy=\"0\" r=\"12\" fill=\"#0b1d3a\"/></g></g><g data-char=\"man\" data-x=\"820\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"shrug\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "voiceover": "Fair. His phone holds the family group, the office group, and one top secret gift plan."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-x=\"200\" data-y=\"1800\" data-s=\"0.8\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "phone": {
+    "pos": "right",
+    "chat": [
+     {
+      "from": "me",
+      "text": "Add to Personal: buy the Secret Santa gift on Thursday",
+      "time": "21:10"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Personal · Due Thursday",
+      "time": "21:10"
+     }
+    ]
+   },
+   "voiceover": "Here's the honest answer. TickOff only sees the messages you send to its own number. Like this one."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "board": {
+    "project": "All tasks",
+    "pending": [
+     {
+      "t": "Pay the electricity bill",
+      "due": "Today",
+      "p": "Home"
+     }
+    ],
+    "working": [
+     {
+      "t": "Year-end report",
+      "due": "Fri",
+      "p": "Work"
+     }
+    ],
+    "done": [
+     {
+      "t": "Book the cab",
+      "p": "Personal"
+     }
+    ],
+    "add": {
+     "col": "pending",
+     "t": "Buy Secret Santa gift",
+     "due": "Thu",
+     "p": "Personal"
+    }
+   },
+   "voiceover": "Your groups, your gossip, your surprises? Untouched. And it asks before deleting anything."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "phone": {
+    "pos": "center",
+    "screen": "lock",
+    "clock": "7:00",
+    "date": "Wednesday",
+    "notifs": [
+     {
+      "title": "TickOff",
+      "time": "7:00",
+      "text": "⏰ Reminder! Your task “Buy the Secret Santa gift” is due tomorrow."
+     }
+    ]
+   },
+   "voiceover": "Wednesday evening, a gentle nudge. The gift is due tomorrow."
+  },
+  {
+   "bg": "desk",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(540 1180) scale(0.7)\"><rect x=\"-150\" y=\"-110\" width=\"300\" height=\"230\" rx=\"16\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-175\" y=\"-170\" width=\"350\" height=\"70\" rx=\"14\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-25\" y=\"-170\" width=\"50\" height=\"290\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -172C-40 -250 -130 -240 -100 -190C-80 -170 -30 -172 0 -172C30 -172 80 -170 100 -190C130 -240 40 -250 0 -172z\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(540 870)\"><path d=\"M0 -40L12 -12L40 0L12 12L0 40L-12 12L-40 0L-12 -12z\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"man\" data-x=\"250\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g><g data-char=\"woman\" data-x=\"840\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"amazed\" data-flip=\"1\" data-shirt=\"#16a34a\" data-pants=\"#1d2230\" data-skin=\"3\"></g></svg>",
+   "voiceover": "Friday. The gift lands. And nobody guesses it was Sam."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-x=\"540\" data-y=\"1800\" data-s=\"0.7\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\"></g></svg>",
+   "cta": {
+    "line": "Your chats stay yours. Your to-dos, one **WhatsApp** message away.",
+    "button": "Start free",
+    "points": "14 days free · No card needed"
+   },
+   "voiceover": "Your chats stay yours. Try TickOff free for fourteen days. No card needed."
+  }
+ ],
+ "thumbnail": {
+  "text": "Does it read **my** chats?"
+ },
+ "end_line": "Only sees what you send it. Nothing else.",
+ "caption": "Does TickOff read my WhatsApp chats? 🤫\nNope. It only sees the messages you send to its own number, and it asks before deleting anything. Your groups (and your Secret Santa plans) stay yours. 🎁\n\nWho did you get for Secret Santa this year? 👇\nStart free for 14 days (no card) → link in bio / tickoff.chat",
+ "first_comment": "What's the one task you'd keep secret from your family group? 😄",
+ "hashtags": [
+  "#tickoff",
+  "#secretsanta",
+  "#productivity",
+  "#todolist",
+  "#whatsapp",
+  "#privacy",
+  "#reminders"
+ ],
+ "claims_check": [
+  {
+   "claim": "TickOff only sees messages sent to its own number",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-22 (tickoff.chat not reachable from this run: fetch permission unanswered, host not on the network allowlist) – please verify before posting"
+  },
+  {
+   "claim": "It asks before deleting anything",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-22 – please verify before posting"
+  },
+  {
+   "claim": "'Add to Personal: …' becomes a task under that project with the due date, shown on the board (Pending / Working / Done)",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-22 – please verify before posting"
+  },
+  {
+   "claim": "Reminders before due dates (sent 19:00, outside quiet hours 22:00–07:00)",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-22 – please verify before posting"
+  },
+  {
+   "claim": "14 days free, no card needed",
+   "source": "CLAUDE.md product section (Price, from https://tickoff.chat); live re-check FAILED 2026-12-22 – please verify before posting"
+  },
+  {
+   "claim": "(context, not stated as fact in the reel) office Secret Santa gift exchanges are common in Indian offices in December",
+   "source": "https://www.businesstoday.in/latest/trends/story/just-to-stop-employees-from-user-calls-out-secret-santa-diwali-celebrations-in-offices-netizens-weigh-in-507827-2025-12-23 and https://www.foundit.in/career-advice/office-secret-santa/ (searched 2026-12-22)"
+  }
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Objection reel answering a privacy doubt using only the product description (sees only messages sent to its own number, asks before deleting, project tasks by message, board, reminders, 14-day free trial with no card). No price, no offer urgency, no 'never'/'100%' privacy absolutes beyond the site's own statement. Secret Santa shown as a secular office gift swap: no religious symbols or content. Sam and his colleague are fictional story characters; no user counts, ratings, reviews or testimonials. Project names Personal/Home/Work only; no real names or numbers. WhatsApp named only as where TickOff works; generic chat UI, no logo, no affiliation implied; no competitor named or mocked. Reminder at 19:00 is outside quiet hours. Note: the live tickoff.chat re-check could not run today."
+ }
+}
