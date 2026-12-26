@@ -1,0 +1,160 @@
+{
+ "title": "POV: Same New Year resolution, third year in a row 😅 #shorts",
+ "format": "pov",
+ "funnel": "awareness",
+ "hook_type": "POV + relatable pain (the resolution you write every year)",
+ "publish_at": "2026-12-27T19:00:00+05:30",
+ "voice_style": "warm, wry Indian-English friend, gently teasing on 'third year in a row', a confident beat on 'just a wish', light and upbeat at the end (voice Puck)",
+ "why_this_reel": "Posts on 27 Dec, the week everyone in India is writing New Year resolutions (and the idea bank has 'New Year resolution → tasks with dates' for late Dec). Last reel was a challenge, so this is a POV (unused since 11 Dec) and awareness. Anwar hasn't appeared since 15 Dec; the signboard painter task, the 2 Jan date, a New Year's Day reminder and the Shop board 'move' are new examples (the 2027 diary myth-buster was about where lists live; this one is about giving a goal a date). No learnings data yet. The live tickoff.chat check failed, so this reel avoids price, platforms and new feature claims and sticks to the core behaviour used in every earlier reel.",
+ "explain_en": "Scene 1 (shop, night): Anwar (green shirt) scratches his head beside a resolutions note with three red tally marks; a star floats. Hook title 'POV: same resolution, third year'. Scene 2 (shop, night): a crooked yellow signboard wobbles, a purple order book slides up, a question mark pulses; Anwar shrugs. Scene 3 (shop, day): a calendar with a green tick pops, Anwar points at it; big text 'No date = wish'. Scene 4 (cream): Anwar presents the TickOff WhatsApp chat: 'Add to Shop: call the signboard painter on 2 Jan' → '✅ Task added · Shop · Due 2 Jan'. Scene 5: lock screen, Friday 1 January 19:00: '⏰ Reminder! Your task “Call the signboard painter” is due tomorrow.' Scene 6: the Shop board, 'Call the signboard painter' flies from Pending to Done ('Start the order book' Mon still pending, 'Restock the shelves' working, 'Clean the counter' done). Scene 7: CTA card 'Give your resolutions a date. One WhatsApp message away.' – Start free, 14 days free · No card needed – Anwar cheering by a small new green signboard, then the branded end card.",
+ "scenes": [
+  {
+   "bg": "shop",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "POV: same **resolution**, again",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(700 820) rotate(6)\"><rect x=\"-120\" y=\"-150\" width=\"240\" height=\"300\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-80 -90h160M-80 -40h120M-80 10h150\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".45\"/><path d=\"M-80 70h70M-80 70\" stroke=\"#5b4cf0\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M20 60v40M45 60v40M70 60v40\" stroke=\"#ff6b6b\" stroke-width=\"9\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(930 1000)\"><path d=\"M0 -50L14 -16L50 -14L22 8L32 44L0 24L-32 44L-22 8L-50 -14L-14 -16z\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"man\" data-shirt=\"#16a34a\" data-pants=\"#1d2230\" data-skin=\"2\" data-x=\"320\" data-y=\"1760\" data-s=\"1\" data-pose=\"think\" data-talk=\"1\"></g></svg>",
+   "voiceover": "POV: It's New Year's Eve, and you're writing the same resolution. Third year in a row."
+  },
+  {
+   "bg": "shop",
+   "time": "night",
+   "camera": "pan-left",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"wobble\"><g transform=\"translate(640 640) rotate(-9)\"><rect x=\"-210\" y=\"-60\" width=\"420\" height=\"120\" rx=\"12\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-150 -10h120M10 -10h140M-120 22h240\" stroke=\"#0b1d3a\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\".35\"/><path d=\"M-150 -60L-180 -130M150 -60L130 -130\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g><g class=\"slide-u\"><g transform=\"translate(720 1180)\"><rect x=\"-90\" y=\"-60\" width=\"180\" height=\"120\" rx=\"8\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -60v120\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-70\" y=\"-40\" width=\"56\" height=\"30\" rx=\"4\" fill=\"#ffffff\"/></g></g><g class=\"pulse\"><g transform=\"translate(870 960)\"><circle r=\"44\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-15 -12Q-15 -28 1 -28Q17 -28 17 -14Q17 -3 3 3V12M3 24v2\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"9\" stroke-linecap=\"round\"/></g></g><g data-char=\"man\" data-shirt=\"#16a34a\" data-pants=\"#1d2230\" data-skin=\"2\" data-x=\"300\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"shrug\" data-talk=\"1\"></g></svg>",
+   "voiceover": "Fix the shop signboard. Start a proper order book. But someday never comes."
+  },
+  {
+   "bg": "shop",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "No date = **wish**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(330 1000)\"><rect x=\"-130\" y=\"-120\" width=\"260\" height=\"240\" rx=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-130\" y=\"-120\" width=\"260\" height=\"66\" rx=\"16\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70 -140v40M70 -140v40\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M-40 20l30 30l60 -70\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g data-char=\"man\" data-shirt=\"#16a34a\" data-pants=\"#1d2230\" data-skin=\"2\" data-x=\"780\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"point\" data-flip=\"1\" data-talk=\"1\"></g></svg>",
+   "voiceover": "Here's the thing. A resolution without a date is just a wish."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-shirt=\"#16a34a\" data-pants=\"#1d2230\" data-skin=\"2\" data-x=\"235\" data-y=\"1800\" data-s=\"0.8\" data-pose=\"present\" data-talk=\"1\"></g></svg>",
+   "phone": {
+    "pos": "right",
+    "chat": [
+     {
+      "from": "me",
+      "text": "Add to Shop: call the signboard painter on 2 Jan",
+      "time": "21:40"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Shop · Due 2 Jan",
+      "time": "21:40"
+     }
+    ]
+   },
+   "voiceover": "So this year, Anwar texts TickOff on WhatsApp. Add to Shop, call the signboard painter on January second."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "phone": {
+    "pos": "center",
+    "screen": "lock",
+    "clock": "19:00",
+    "date": "Friday, 1 January",
+    "notifs": [
+     {
+      "title": "TickOff",
+      "time": "19:00",
+      "text": "⏰ Reminder! Your task “Call the signboard painter” is due tomorrow."
+     }
+    ]
+   },
+   "voiceover": "On New Year's Day, a little nudge. It's due tomorrow."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "board": {
+    "project": "Shop",
+    "pending": [
+     {
+      "t": "Call the signboard painter",
+      "due": "Today",
+      "p": "Shop"
+     },
+     {
+      "t": "Start the order book",
+      "due": "Mon",
+      "p": "Shop"
+     }
+    ],
+    "working": [
+     {
+      "t": "Restock the shelves",
+      "due": "Today",
+      "p": "Shop"
+     }
+    ],
+    "done": [
+     {
+      "t": "Clean the counter",
+      "p": "Shop"
+     }
+    ],
+    "move": {
+     "t": "Call the signboard painter",
+     "to": "done"
+    }
+   },
+   "voiceover": "Painter called. New board on the way. Resolution? Ticked off."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(250 1500) scale(.6)\"><rect x=\"-200\" y=\"-60\" width=\"400\" height=\"120\" rx=\"12\" fill=\"#16a34a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-140 -8h110M10 -8h130M-110 24h220\" stroke=\"#ffffff\" stroke-width=\"9\" stroke-linecap=\"round\"/></g></g><g data-char=\"man\" data-shirt=\"#16a34a\" data-pants=\"#1d2230\" data-skin=\"2\" data-x=\"720\" data-y=\"1800\" data-s=\"0.7\" data-pose=\"cheer\" data-talk=\"1\"></g></svg>",
+   "cta": {
+    "line": "Give your resolutions a **date**. One WhatsApp message away.",
+    "button": "Start free",
+    "points": "14 days free · No card needed"
+   },
+   "voiceover": "Give your resolutions a date. Try TickOff free for fourteen days."
+  }
+ ],
+ "thumbnail": {
+  "text": "Same **resolution** again?"
+ },
+ "end_line": "New year, new dates. Let TickOff remember them.",
+ "caption": "Same resolution, third year in a row? 😅\nA resolution without a date is just a wish. Anwar gave his a date in one WhatsApp message, and got a nudge the day before.\n\nWhat's the resolution you've written more than once? 👇\nTry TickOff free for 14 days (no card) → link in bio / tickoff.chat 🎉",
+ "first_comment": "Drop your resolution below and give it a date 👇",
+ "hashtags": [
+  "#tickoff",
+  "#newyearresolution",
+  "#newyear2027",
+  "#productivity",
+  "#todolist",
+  "#whatsapp",
+  "#smallbusiness",
+  "#reminders"
+ ],
+ "claims_check": [
+  {
+   "claim": "'Add to Shop: …' on WhatsApp becomes a task under that project with the due date, shown on the board (Pending / Working / Done)",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-26 (tickoff.chat fetch permission went unanswered in this unattended run) – please verify before posting"
+  },
+  {
+   "claim": "Reminders before due dates (shown at 19:00 the day before, outside quiet hours 22:00–07:00)",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-26 (tickoff.chat fetch permission went unanswered in this unattended run) – please verify before posting"
+  },
+  {
+   "claim": "14 days free, no card needed",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-26 (tickoff.chat fetch permission went unanswered in this unattended run) – please verify before posting (same wording as all earlier reels and the locked end card)"
+  },
+  {
+   "claim": "(context, not stated as fact in the reel) Indians are making New Year 2027 resolutions this week",
+   "source": "https://www.dynamitenews.com/lifestyle-and-travel/new-year-resolutions-2027-how-to-stick-to-goals (searched 2026-12-26)"
+  }
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Awareness POV using only core product behaviour (task by WhatsApp message into a project with a date, reminder the day before, board columns) and the standard 14-day no-card trial. No price, no offer, no urgency. Resolutions are shop chores (signboard, order book), no health, fitness or money-return claims. Anwar and the painter are fictional; no user counts, ratings, reviews or testimonials; no real names or numbers. WhatsApp named only as where TickOff works; generic chat UI, no logo, no affiliation; no competitor named. New Year shown secularly. Reminder at 19:00 is outside quiet hours. Note: the live tickoff.chat re-check could not run today."
+ }
+}
