@@ -1,0 +1,138 @@
+{
+ "title": "Your first 2 weeks of 2027, free. No card needed 🎉 #shorts",
+ "format": "offer",
+ "funnel": "conversion",
+ "hook_type": "bold offer question tied to the New Year",
+ "publish_at": "2026-12-29T19:00:00+05:30",
+ "voice_style": "warm, confident Indian-English friend letting you in on a good deal; playful on 'one very pending bill', calm and reassuring on 'you never gave a card', clear and direct on the CTA, never salesy (voice Puck)",
+ "why_this_reel": "Nine reels so far and none was a conversion reel (target ~15%), and the last one was an awareness POV, so an offer reel is due and doesn't break the 'no 2 conversion in a row' rule. It posts Tue 29 Dec: anyone who starts the 14-day trial that evening gets the whole first week back at work (Mon 4 Jan) inside the trial, which is the natural, honest hook (back-to-office after the holidays is this week's theme). Sam leads (last seen 23 Dec). The client-review task, the Work board with an 'add' and the 14-ticks calendar are new examples. No learnings data yet. The live tickoff.chat check failed, so the reel sticks to the trial wording on the locked end card and core behaviour, with no price, no 'cancel any time' and no time-limited urgency.",
+ "explain_en": "Scene 1 (room, night): Sam (blue shirt) looks amazed as a purple gift box pops up and a calendar floats out of it with the first ten days green; a star pulses. Hook title 'First 2 weeks of 2027? Free'. Scene 2 (room, night): sticky notes drift down, a ringing phone shakes, a bill with a red stamp wobbles; Sam shrugs. Scene 3 (cream): Sam presents the TickOff WhatsApp chat: 'Add to Work: book the client review on 5 Jan' → '✅ Task added · Work · Due 5 Jan'. Scene 4: the Work board, 'Book the client review' (Tue) pops into Pending next to 'Pay the electricity bill', 'Draft the monthly report' (working) and 'Clear the inbox' (done). Scene 5 (room, day): a big calendar with fourteen green ticked days; big text '14 days free'; Sam cheers. Scene 6: CTA card 'Your first two weeks of 2027, free.' – Start free, 14 days free · No card needed – Sam cheering below, then the branded end card.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "First 2 weeks of 2027? **Free**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(720 1060)\"><rect x=\"-150\" y=\"-40\" width=\"300\" height=\"200\" rx=\"14\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-170\" y=\"-90\" width=\"340\" height=\"70\" rx=\"12\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -90V160\" stroke=\"#ffe066\" stroke-width=\"30\"/><path d=\"M0 -90V160\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"float\"><g transform=\"translate(720 760) rotate(-6)\"><rect x=\"-130\" y=\"-110\" width=\"260\" height=\"220\" rx=\"14\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-130\" y=\"-110\" width=\"260\" height=\"56\" rx=\"14\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-105\" y=\"-35\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#16a34a\"/><rect x=\"-53\" y=\"-35\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#16a34a\"/><rect x=\"-1\" y=\"-35\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#16a34a\"/><rect x=\"51\" y=\"-35\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#16a34a\"/><rect x=\"103\" y=\"-35\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#16a34a\"/><rect x=\"-105\" y=\"11\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#16a34a\"/><rect x=\"-53\" y=\"11\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#16a34a\"/><rect x=\"-1\" y=\"11\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#16a34a\"/><rect x=\"51\" y=\"11\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#16a34a\"/><rect x=\"103\" y=\"11\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#16a34a\"/><rect x=\"-105\" y=\"57\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#e9e6f7\"/><rect x=\"-53\" y=\"57\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#e9e6f7\"/><rect x=\"-1\" y=\"57\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#e9e6f7\"/><rect x=\"51\" y=\"57\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#e9e6f7\"/><rect x=\"103\" y=\"57\" width=\"38\" height=\"34\" rx=\"6\" fill=\"#e9e6f7\"/></g></g><g class=\"pulse\"><g transform=\"translate(930 600)\"><path d=\"M0 -36L10 -10L36 -8L16 8L22 34L0 20L-22 34L-16 8L-36 -8L-10 -10z\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"man\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\" data-x=\"290\" data-y=\"1760\" data-s=\"1\" data-pose=\"amazed\" data-talk=\"1\"></g></svg>",
+   "voiceover": "Your first two weeks of twenty twenty-seven? Try them free."
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "pan-left",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-d\"><g transform=\"translate(700 620) rotate(-8)\"><rect x=\"-80\" y=\"-80\" width=\"160\" height=\"160\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-50 -30h100M-50 10h70\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".4\"/></g></g><g class=\"slide-d\"><g transform=\"translate(900 760) rotate(10)\"><rect x=\"-75\" y=\"-75\" width=\"150\" height=\"150\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-45 -25h90M-45 15h60\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".4\"/></g></g><g class=\"shake\"><g transform=\"translate(720 980)\"><rect x=\"-55\" y=\"-95\" width=\"110\" height=\"190\" rx=\"18\" fill=\"#1d2230\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-40\" y=\"-70\" width=\"80\" height=\"130\" rx=\"6\" fill=\"#9fd3f2\"/><path d=\"M75 -60q20 20 0 40M95 -75q35 35 0 70\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g><g class=\"wobble\"><g transform=\"translate(900 1180) rotate(6)\"><rect x=\"-90\" y=\"-110\" width=\"180\" height=\"220\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-55 -60h110M-55 -20h110M-55 20h70\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".4\"/><circle cx=\"40\" cy=\"65\" r=\"22\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"man\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\" data-x=\"300\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"shrug\" data-talk=\"1\"></g></svg>",
+   "voiceover": "Sam is back at work on Monday. And January's list is already scary. Calls, reports, one very pending bill."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\" data-x=\"235\" data-y=\"1800\" data-s=\"0.8\" data-pose=\"present\" data-talk=\"1\"></g></svg>",
+   "phone": {
+    "pos": "right",
+    "chat": [
+     {
+      "from": "me",
+      "text": "Add to Work: book the client review on 5 Jan",
+      "time": "21:15"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Work · Due 5 Jan",
+      "time": "21:15"
+     }
+    ]
+   },
+   "voiceover": "So tonight, he starts TickOff. No card, nothing to set up. He just texts it on WhatsApp. Add to Work, book the client review on the fifth."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "board": {
+    "project": "Work",
+    "pending": [
+     {
+      "t": "Pay the electricity bill",
+      "due": "Mon",
+      "p": "Work"
+     }
+    ],
+    "working": [
+     {
+      "t": "Draft the monthly report",
+      "due": "Mon",
+      "p": "Work"
+     }
+    ],
+    "done": [
+     {
+      "t": "Clear the inbox",
+      "p": "Work"
+     }
+    ],
+    "add": {
+     "col": "pending",
+     "t": "Book the client review",
+     "due": "Tue",
+     "p": "Work"
+    }
+   },
+   "voiceover": "It lands on one clean board, with the date. Pending, working, done."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "**14** days free",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 1000)\"><rect x=\"-230\" y=\"-200\" width=\"460\" height=\"400\" rx=\"20\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-230\" y=\"-200\" width=\"460\" height=\"80\" rx=\"20\" fill=\"#5b4cf0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g class=\"pop\"><rect x=\"-200\" y=\"-95\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M-188 -68l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"-142\" y=\"-95\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M-130 -68l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"-84\" y=\"-95\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M-72 -68l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"-26\" y=\"-95\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M-14 -68l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"32\" y=\"-95\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M44 -68l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"90\" y=\"-95\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M102 -68l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"148\" y=\"-95\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M160 -68l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"-200\" y=\"-25\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M-188 2l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"-142\" y=\"-25\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M-130 2l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"-84\" y=\"-25\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M-72 2l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"-26\" y=\"-25\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M-14 2l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"32\" y=\"-25\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M44 2l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"90\" y=\"-25\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M102 2l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"148\" y=\"-25\" width=\"46\" height=\"54\" rx=\"8\" fill=\"#16a34a\" opacity=\".9\"/><path d=\"M160 2l8 8l14 -16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><rect x=\"-200\" y=\"60\" width=\"400\" height=\"80\" rx=\"14\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"man\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\" data-x=\"900\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"cheer\" data-flip=\"1\" data-talk=\"1\"></g></svg>",
+   "voiceover": "Fourteen days to see if it fits your life. Love it? Stay. Not for you? You never gave a card."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-shirt=\"#3a86ff\" data-pants=\"#1d2230\" data-skin=\"2\" data-x=\"540\" data-y=\"1800\" data-s=\"0.7\" data-pose=\"cheer\" data-talk=\"1\"></g></svg>",
+   "cta": {
+    "line": "Your first two weeks of 2027, **free**.",
+    "button": "Start free",
+    "points": "14 days free · No card needed"
+   },
+   "voiceover": "Start tonight, and the trial covers your whole first week back. No card needed. Link in bio."
+  }
+ ],
+ "thumbnail": {
+  "text": "2 weeks of 2027, **free**"
+ },
+ "end_line": "Try January with TickOff. Free for 14 days.",
+ "caption": "Back at work on Monday? 😬\nStart TickOff tonight and your whole first week back is inside the 14-day free trial. Text your tasks on WhatsApp, see them on one board, get reminded.\n\nWhat's the first thing on your January list? 👇\nStart free for 14 days (no card) → link in bio / tickoff.chat 🎉",
+ "first_comment": "What's the one task you'll add first? 👇",
+ "hashtags": [
+  "#tickoff",
+  "#newyear2027",
+  "#productivity",
+  "#todolist",
+  "#whatsapp",
+  "#worksmarter",
+  "#taskmanagement"
+ ],
+ "claims_check": [
+  {
+   "claim": "14 days free, no card needed (nothing to pay during the trial; 'you never gave a card')",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-28 (tickoff.chat fetch permission went unanswered in this unattended run) – please verify before posting (same wording as all earlier reels and the locked end card)"
+  },
+  {
+   "claim": "'Add to Work: …' on WhatsApp becomes a task under that project with the due date, shown on the board (Pending / Working / Done)",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-28 (tickoff.chat fetch permission went unanswered in this unattended run) – please verify before posting"
+  },
+  {
+   "claim": "Nothing to set up: you just message the TickOff number",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-28 (tickoff.chat fetch permission went unanswered in this unattended run) – please verify before posting"
+  },
+  {
+   "claim": "(context, not stated as fact in the reel) offices in India return after the New Year holidays; Mon 4 Jan 2027 is the first full working week",
+   "source": "https://www.officeholidays.com/holidays/india/international-new-years-day and https://www.storyboard18.com/how-it-works/indias-it-giants-tighten-return-to-office-rules-amid-ai-disruption-87216.htm (searched 2026-12-28)"
+  }
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Conversion reel built only on the standard trial (14 days free, no card needed) and core behaviour (task by WhatsApp message into a project with a date, board columns). No price, no 'cancel any time', no discount and no time-limited urgency: 'start tonight' is just the natural moment, and 'covers your whole first week back' is true for anyone starting on 29 Dec (14 days runs to 12 Jan). Sam is fictional; no user counts, ratings, reviews or testimonials; no real names or numbers. WhatsApp named only as where TickOff works; generic chat UI, no logo, no affiliation; no competitor named. New Year shown secularly; no financial-return claims. Note: the live tickoff.chat re-check could not run today."
+ }
+}
