@@ -1,5 +1,0 @@
-{
- "at": "2026-12-30T10:05:11+00:00",
- "status": "failed",
- "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/tickoff-reels/tickoff-reels/scripts/tts.py', '/home/runner/work/tickoff-reels/tickoff-reels/reels/2027-01-02-first-two-weeks-free']' returned non-zero exit status 1."
-}
