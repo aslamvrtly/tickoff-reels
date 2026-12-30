@@ -1,0 +1,127 @@
+{
+ "title": "Midnight. 200 messages. One client task. 🎆 #shorts",
+ "format": "feature",
+ "funnel": "consideration",
+ "hook_type": "relatable pain + timely moment (New Year's Eve message flood)",
+ "publish_at": "2026-12-31T19:00:00+05:30",
+ "voice_style": "warm, playful Indian-English friend on New Year's Eve; a little breathless on the midnight flood, a conspiratorial 'uh-oh' on the buried client message, calm and cosy on quiet hours, bright on the CTA (voice Puck)",
+ "why_this_reel": "Posts at 7 PM on New Year's Eve (31 Dec), hours before the yearly midnight flood of 'Happy New Year' messages and calls — something every viewer is about to live through tonight. NYE is also one of India's busiest phone nights (record quick-commerce orders reported last year). The last reel was a conversion offer, so this one is consideration and not conversion; format 'feature' (last used 17 Dec, never back-to-back) spotlights two features no reel has shown yet: quiet hours (22:00–07:00) and the morning list on a work day. Riya (freelancer) returns after 10 days; new project (Bakery), new chat example, new hook. Avoids repeating the resolution / diary / first-two-weeks angles of the last three New Year reels.",
+ "explain_en": "Scene 1 (city, night): fireworks pop over the skyline; Riya (purple shirt) stares amazed at her phone, which shakes with a pile of messages and a red badge. Hook: 'Midnight. 200 new messages.' Scene 2 (room, night): chat bubbles float everywhere; one yellow bubble pulses in the middle — the client asking to start the logo on Monday — while Riya thinks. Big text '1 client'. Scene 3 (cream): Riya presents the TickOff WhatsApp chat: 'Add to Bakery: start the logo on 4 Jan' (23:58) → '✅ Task added · Bakery · Due Mon 4 Jan'. Scene 4 (city, night): a moon, one last firework and a phone with a moon on its screen; big text '10 PM – 7 AM'; Riya cheers — quiet hours, no task reminders tonight. Scene 5 (cream): lock screen, Monday 4 January, 8:00 — TickOff 'Good morning! ☀️ 1 task due today: Start the logo (Bakery)'. Scene 6: CTA card 'New year. Nothing buried in the chat.' – Start free, 14 days free · No card needed – Riya waving, then the branded end card.",
+ "scenes": [
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Midnight. **200** new messages.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(200 700)\"><path d=\"M35 0L100 0M-35 0L-100 0M0 35L0 100M0 -35L0 -100M24 24L70 70M-24 24L-70 70M24 -24L70 -70M-24 -24L-70 -70\" stroke=\"#ffe066\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle r=\"14\" fill=\"#ffffff\"/></g></g><g class=\"pop\"><g transform=\"translate(540 640)\"><path d=\"M28 0L80 0M-28 0L-80 0M0 28L0 80M0 -28L0 -80M19 19L56 56M-19 19L-56 56M19 -19L56 -56M-19 -19L-56 -56\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle r=\"14\" fill=\"#ffffff\"/></g></g><g class=\"pop\"><g transform=\"translate(880 720)\"><path d=\"M33 0L95 0M-33 0L-95 0M0 33L0 95M0 -33L0 -95M23 23L66 66M-23 23L-66 66M23 -23L66 -66M-23 -23L-66 -66\" stroke=\"#9fd3f2\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle r=\"14\" fill=\"#ffffff\"/></g></g><g class=\"shake\"><g transform=\"translate(330 1180)\"><rect x=\"-110\" y=\"-190\" width=\"220\" height=\"380\" rx=\"34\" fill=\"#1d2230\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-88\" y=\"-160\" width=\"176\" height=\"310\" rx=\"16\" fill=\"#ffffff\"/><rect x=\"-70\" y=\"-135\" width=\"140\" height=\"40\" rx=\"14\" fill=\"#16a34a\"/><rect x=\"-70\" y=\"-77\" width=\"110\" height=\"40\" rx=\"14\" fill=\"#9fd3f2\"/><rect x=\"-70\" y=\"-19\" width=\"140\" height=\"40\" rx=\"14\" fill=\"#16a34a\"/><rect x=\"-70\" y=\"39\" width=\"110\" height=\"40\" rx=\"14\" fill=\"#ffe066\"/><rect x=\"-70\" y=\"97\" width=\"140\" height=\"40\" rx=\"14\" fill=\"#9fd3f2\"/><circle cx=\"95\" cy=\"-175\" r=\"40\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"woman\" data-x=\"760\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "voiceover": "Midnight. Happy New Year! And Riya's phone? Two hundred messages in ten minutes."
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "big": "**1** client",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><rect x=\"120\" y=\"780\" width=\"260\" height=\"80\" rx=\"30\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"400\" y=\"880\" width=\"220\" height=\"80\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"140\" y=\"1000\" width=\"300\" height=\"80\" rx=\"30\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"440\" y=\"1110\" width=\"200\" height=\"80\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"120\" y=\"1220\" width=\"240\" height=\"80\" rx=\"30\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"400\" y=\"1330\" width=\"260\" height=\"80\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pulse\"><g transform=\"translate(330 1060)\"><rect x=\"-150\" y=\"-55\" width=\"300\" height=\"110\" rx=\"36\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-90 -10h180M-90 22h120\" stroke=\"#0b1d3a\" stroke-width=\"9\" stroke-linecap=\"round\"/></g></g><g data-char=\"woman\" data-x=\"850\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "voiceover": "Somewhere in that flood, one client. Can we start the logo on Monday? By morning, it'll be buried."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"woman\" data-x=\"200\" data-y=\"1800\" data-s=\"0.8\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "phone": {
+    "pos": "right",
+    "chat": [
+     {
+      "from": "me",
+      "text": "Add to Bakery: start the logo on 4 Jan",
+      "time": "23:58"
+     },
+     {
+      "from": "bot",
+      "text": "✅ Task added · Bakery · Due Mon 4 Jan",
+      "time": "23:58"
+     }
+    ]
+   },
+   "voiceover": "So, before the next round of fireworks, she texts TickOff on WhatsApp. Add to Bakery, start the logo on the fourth. Saved."
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "zoom-out",
+   "big": "**10 PM**–7 AM",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(250 680)\"><path d=\"M31 0L90 0M-31 0L-90 0M0 31L0 90M0 -31L0 -90M22 22L62 62M-22 22L-62 62M22 -22L62 -62M-22 -22L-62 -62\" stroke=\"#ffe066\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle r=\"14\" fill=\"#ffffff\"/></g></g><g class=\"pop\"><g transform=\"translate(820 620)\"><path d=\"M28 0L80 0M-28 0L-80 0M0 28L0 80M0 -28L0 -80M19 19L56 56M-19 19L-56 56M19 -19L56 -56M-19 -19L-56 -56\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle r=\"14\" fill=\"#ffffff\"/></g></g><g class=\"pop\"><g transform=\"translate(360 1200)\"><rect x=\"-110\" y=\"-190\" width=\"220\" height=\"380\" rx=\"34\" fill=\"#1d2230\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-88\" y=\"-160\" width=\"176\" height=\"310\" rx=\"16\" fill=\"#9fd3f2\"/><circle cx=\"0\" cy=\"-20\" r=\"55\" fill=\"#ffe066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"28\" cy=\"-40\" r=\"48\" fill=\"#9fd3f2\"/></g></g><g data-char=\"woman\" data-x=\"790\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"cheer\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "voiceover": "And from ten at night to seven in the morning? Quiet hours. No task reminders during the celebrations."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "phone": {
+    "pos": "center",
+    "screen": "lock",
+    "clock": "8:00",
+    "date": "Monday, 4 January",
+    "notifs": [
+     {
+      "title": "TickOff",
+      "time": "8:00",
+      "text": "Good morning! ☀️ 1 task due today: Start the logo (Bakery)"
+     }
+    ]
+   },
+   "voiceover": "Monday, eight AM. Her morning list is waiting. Start the logo. Not one wish in the way."
+  },
+  {
+   "bg": "cream",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"woman\" data-x=\"540\" data-y=\"1800\" data-s=\"0.7\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#5b4cf0\" data-pants=\"#1d2230\" data-skin=\"1\"></g></svg>",
+   "cta": {
+    "line": "New year. Nothing buried in the **WhatsApp** chat.",
+    "button": "Start free",
+    "points": "14 days free · No card needed"
+   },
+   "voiceover": "New year, nothing buried. Try TickOff free for fourteen days."
+  }
+ ],
+ "thumbnail": {
+  "text": "Midnight. **200** messages."
+ },
+ "end_line": "Happy New Year. Nothing forgotten.",
+ "caption": "Midnight = 200 'Happy New Year' messages 🎆\nIf one of them is a client asking for work, send it to TickOff on WhatsApp with a date. Quiet hours keep task reminders off from 10 PM to 7 AM, and your morning list is ready when you're back.\n\nHow many New Year messages do you get by 12:10? 👇\nStart free for 14 days (no card) → link in bio / tickoff.chat",
+ "first_comment": "Be honest: do you reply to every New Year wish, or just heart-react them all? 😄",
+ "hashtags": [
+  "#tickoff",
+  "#newyear",
+  "#freelancer",
+  "#whatsapp",
+  "#productivity",
+  "#reminders",
+  "#todolist"
+ ],
+ "claims_check": [
+  {
+   "claim": "'Add to Bakery: start the logo on 4 Jan' sent on WhatsApp becomes a task under that project with the due date",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-30 (tickoff.chat fetch permission went unanswered in this unattended run) – please verify before posting"
+  },
+  {
+   "claim": "Quiet hours 22:00–07:00: no task reminders at night",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-30 – please verify before posting (first reel to show this feature)"
+  },
+  {
+   "claim": "Morning task list arrives in the morning",
+   "source": "CLAUDE.md product section (from https://tickoff.chat); live re-check FAILED 2026-12-30 – please verify before posting"
+  },
+  {
+   "claim": "14 days free, no card needed",
+   "source": "CLAUDE.md product section (Price, from https://tickoff.chat); live re-check FAILED 2026-12-30 – please verify before posting"
+  },
+  {
+   "claim": "(context, not stated in the reel) New Year's Eve is one of India's busiest phone/ordering nights",
+   "source": "https://www.storyboard18.com/amp/brand-marketing/indians-rang-in-2026-with-biryani-pizza-and-1-3k-orders-a-minute-on-swiggy-86860.htm and https://curlytales.com/on-new-years-eve-india-instamarted-x-grapes-x-cakes-and-more-reveals-report (searched 2026-12-30)"
+  }
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "New Year's Eve shown with fireworks and a phone only: no alcohol, no party drinking, no religious content. Only TickOff features from the product description (project task via WhatsApp message, quiet hours 22:00–07:00, morning list, 14-day free trial with no card); no price, no urgency, no offer deadline. The '200 messages' is Riya's story moment, not a statistic or user count. Riya is a fictional story character; no testimonials, ratings or user numbers. 'Bakery' is a generic project name, no real client, names or numbers. WhatsApp named only as where TickOff works; no logo, no affiliation; no competitor named. The bot reply at 23:58 is a direct reply to her own message (not a reminder), consistent with quiet hours covering reminders. 4 Jan 2027 is a Monday. Note: the live tickoff.chat re-check could not run today."
+ }
+}
